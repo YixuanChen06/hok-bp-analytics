@@ -13,7 +13,7 @@ def test_real_exports():
         return json.loads((WEB / (name + ".json")).read_text(encoding="utf8"))
 
     assert {f.stem for f in WEB.glob("*.json")} == set(
-        "heroes_meta meta_by_season team_elo_timeline model_weights pairwise_lookup blunder_cases".split()
+        "heroes_meta meta_by_season team_elo_timeline model_weights pairwise_lookup blunder_cases ban_and_residual ingame_wpa replay_timeline".split()
     )
     roles = {h["id"]: h["primary_role"] for h in read("heroes_meta")["heroes"]}
     with (REPORT / "audit.csv").open() as f:

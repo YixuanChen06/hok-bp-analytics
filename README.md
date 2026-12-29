@@ -2,7 +2,7 @@
 
 基于 28 项职业赛事的 **9,662 个常规小局**，用动态战队 Elo 控制可观测的实力差异，再把赛前预测拆成选边、战队实力、单英雄、队内协同和跨队克制五项。离线模型与纯静态看板共同回答三个问题：控制战队实力后，哪些热门英雄值得复盘？交互项与后校准能否改善预测？同一手换人，模型给出的增益有多稳健？
 
-**v1.0-bp-only** · [看板演示](docs/demo.gif) · [发布说明](docs/publishing.md)
+**v2.0 开发版** · 基线标签 `v1.0-bp-only` · [看板演示](docs/demo.gif) · [发布说明](docs/publishing.md)
 - **核心指标快照**：常规小局 `9,662` ｜ 基线 `M0 Log-Loss 0.670563` ｜ 最佳单英雄 `M1 Log-Loss 0.667374` ｜ 交互归因 `M2a Log-Loss 0.670233` ｜ Python/TS 双端对账最大误差 `2.78 × 10⁻¹⁷`
 
 ![BP 决策模拟器主界面](docs/dashboard.png)
@@ -11,7 +11,11 @@
 
 ---
 
-## 核心发现先行（Executive Summary）
+## v1.0 · 赛前 BP 归因
+
+**当前进度**　[赛前与统计诊断](reports/sprint1_v2.md)已用真实赛事回测。局内节点已复核 **0 局**，HUD 回放 **0 场**。局内页仅展示采集进度，未发布任何抢龙收益或实时胜率结论。可直接使用[首批 10 局工作表](data/ingame/pilot_10.csv)。
+
+### 核心发现
 
 ### 1. 蓝方实际胜率走高，赛前模型先验仍低于 50%
 
@@ -73,7 +77,7 @@ $$
 
 ---
 
-## 消融实验与校准诊断
+## v1.1 · 消融实验、统计诊断与校准取舍
 
 ### 1. 消融对比与 288 组交互正则网格诊断
 
@@ -121,7 +125,30 @@ $$
 
 ---
 
-## 代表性复盘案例与 Bootstrap 稳健性
+### 3. 回看哪些补丁值得跟踪
+
+四个验证窗共 1,441 局。以下 95% 区间按系列赛配对重采样，负差表示损失下降。策略是在观察既有结果后提出的，保留原权重，等待新赛季独立验证。
+
+| 对照 | Log-Loss | Brier | 相对各自基线的 ΔLL [95%] |
+| --- | ---: | ---: | --- |
+| 校准至少 200 / 300 / 400 局，相对 M2a | 0.667301 | 0.237453 | −0.002932 [−0.005869, −0.000405] |
+| 仅截距改用 30 天半衰期，相对 M1 | 0.664959 | 0.236314 | −0.002415 [−0.004602, −0.000254] |
+
+三种门槛都只跳过 143 局校准窗，后三窗 872 局的 ΔLL 为 −0.004846，95% 区间 [−0.009310, +0.000385] 跨零。年度总决赛 158 局的中性蓝方先验从 48.66% 上调到 51.18%，与实际 59.49% 仍有差距。实际胜率还受阵容与对手分布影响。
+
+2026 年猪八戒有 61/70 次走打野（87.14%），对抗路占比低于 15% 阈值。[动态分路](reports/dynamic_roles.json)只作审计，保留 26 名静态摇摆位。战队残差按 25 局收缩，包含执行、版本与模型误差。688 个历史 Ban 状态按对手增益乘以平滑偏好排序。9,662 局时长曲线按预设英雄标签分组，时长为赛后变量，不能推断拖长比赛能提高胜率。
+
+## v2.0 · 局内动态胜率与 WPA
+
+[标注与运行指南](data/ingame/ANNOTATION_SOP.md)给出采集规则。使用赛前 M1 窗外预测作为起点，加入经济、推塔、控龙和存活人数差，按系列赛五折验证。先验单调衰减属于设计假设。满足 20 个复核小局、5 个系列赛及两种赛果后才比较赛前、即时、融合三个模型。决策方 WPA 衡量前后概率变化，无法分离视野、技能冷却或临场指挥的作用。
+
+> **小样本提示**　事件桶 n < 10 时灰显。HUD 回放计划仅选 3–5 场，所有帧只作演示，不进入训练。当前没有经过核验的局内案例。
+
+## 复盘演示原型
+
+以下为真实赛前 BP 复盘。局内 HUD 原型需另行提供经复核的本地录像时间轴。
+
+### 代表性复盘案例与 Bootstrap 稳健性
 
 **对局**：2026 年 10 月 16 日，**北京 WB vs 南通 Hero 久竞**，Bo5 第三局第 17 手（红方中路）。
 
@@ -152,22 +179,25 @@ $$
 
 ## 交互看板与工程验证
 
-纯前端静态站点（`web/`，Vite + React + TypeScript + Tailwind + ECharts），离线 Python 导出 6 份静态 JSON（`heroes_meta.json`、`model_weights.json`、`meta_by_season.json`、`pairwise_lookup.json`、`team_elo_timeline.json`、`blunder_cases.json`），零后端实时推理，支持深/浅色切换与断网无破图英雄徽章：
+纯前端静态站点（`web/`，Vite + React + TypeScript + Tailwind + ECharts），离线 Python 导出 6 份 BP 静态 JSON（`heroes_meta.json`、`model_weights.json`、`meta_by_season.json`、`pairwise_lookup.json`、`team_elo_timeline.json`、`blunder_cases.json`），零后端实时推理，支持深/浅色切换与断网无破图英雄徽章：
 
 1. **实时 BP 决策模拟器**：支持 **M1 / M2a 模型切换**、**「代入战队 Elo / 纯 BP 视角」切换**、副分路摇摆位开关、全局 BP 已锁英雄标记、五段归因瀑布图与 Top-3 推荐点选。
 2. **版本生态四象限**：按赛季查看 Ban + Pick 热度与观察胜率。赛季字段 `delta_p` 为原始胜率减 50%，模型净效应视角另用固定权重计算 `sigmoid(wᵢ) − 0.5`，可一键高亮高 Ban 低胜陷阱区。
 3. **英雄克制与协同图谱**：展示最克制、最怕对位与最佳搭档，每条记录强制标注真实样本量并支持过滤小样本。
 4. **经典 BP 失误复盘室**：10 场真实赛事逐手胜率折线与 30 个替代方案对比卡片，支持一键载入模拟器继续 What-If 推演。
 
+5. **Ban 与残差** 使用 `ban_and_residual.json` 展示校准对照、战队四象限、历史禁用建议与时长曲线。
+6. **局内复盘** 按需读取 `ingame_wpa.json` 与 `replay_timeline.json`。局内流程验证状态独立于 BP 的真实数据标记。
+
 ### 自动化回归与 Python / TS 双端对账
 
 | 检查项 | 实测结果 |
 | :--- | :--- |
 | 防泄露单元测试（`tests/test_no_leakage.py`） | ✅ 8 passed |
-| Python 全部测试 | ✅ 9 passed |
+| Python 全部测试 | ✅ 15 passed（含 OpenCV） |
 | 前端 Vitest 单元测试 | ✅ 7 passed |
 | TypeScript 检查与 Vite 生产构建 | ✅ 无错误、无构建警告 |
-| 6 份静态 JSON 打包一致性 | ✅ 通过 |
+| 9 份静态 JSON 打包一致性 | ✅ 通过 |
 | 三张分析图重新绘制一致性 | ✅ 逐像素一致 |
 | 10 场复盘、30 个替代方案重算 | ✅ 一致 |
 
@@ -216,6 +246,11 @@ test -f data/raw/kpl-bp-dataset/data/battles.jsonl || sh download.sh
 python run_pipeline.py
 python web/sync_case_locks.py
 python -m src.models.diagnose_ablation  # 可选，重跑网格与 Bootstrap
+python -m src.analytics.sprint1
+python -m src.ingame.validate_milestones
+python -m src.ingame.dynamic_wp
+python -m src.ingame.build_replay_json
+python -m pip install opencv-python-headless  # 图像测试可选
 pytest -q
 python verify_results.py
 
@@ -225,4 +260,4 @@ npm --prefix web run build
 npm --prefix web run preview
 ```
 
-**GitHub Pages 部署**　先在仓库 Settings → Pages → Build and deployment → Source 选择 GitHub Actions。向 main 推送 web 目录或工作流变更，或手动启动[部署工作流](.github/workflows/deploy.yml)。工作流执行前端测试、构建、六份 JSON 校验及部署。上线后按[发布清单](docs/publishing.md)核实真实数据模式，再更新首屏网址。
+**GitHub Pages 部署**　先在仓库 Settings → Pages → Build and deployment → Source 选择 GitHub Actions。向 main 推送 web 目录或工作流变更，或手动启动[部署工作流](.github/workflows/deploy.yml)。工作流执行前端测试、构建、九份 JSON 校验及部署。上线后按[发布清单](docs/publishing.md)核实真实数据模式，再更新首屏网址。

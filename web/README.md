@@ -13,7 +13,7 @@ npm run preview
 
 ## 数据更新
 
-六个 JSON 由上级 Python 管线写入 web/data，构建时复制到 dist/data。若缺失、无法解析或模型标记为演示，整组切换到 25 名英雄、3 个赛季、2 个案例的示意数据。仅演示期间每 15 秒自动重试。真实运行时只请求六个本地 JSON。原始数据来自 [KPL BP Dataset](https://github.com/Fire-Phoenixs/kpl-bp-dataset)，对外发布前请核对数据来源的 NOTICE。
+六个 JSON 由上级 Python 管线写入 web/data，构建时复制到 dist/data。若缺失、无法解析或模型标记为演示，整组切换到 25 名英雄、3 个赛季、2 个案例的示意数据。仅演示期间每 15 秒自动重试。首屏只请求六个 BP JSON。Ban 与残差、局内复盘按需加载另外三个本地 JSON，缺失时单独提示。原始数据来自 [KPL BP Dataset](https://github.com/Fire-Phoenixs/kpl-bp-dataset)，对外发布前请核对数据来源的 NOTICE。
 
 案例 JSON 未携带前几局锁定记录。现有 10 场按 case_id 关联预生成的 src/data/caseLocks.ts。更新 Python 数据后可在 web 目录运行 `python3 sync_case_locks.py` 读取上级 reports/audit.csv 再构建。没有记录的非首局会提示手动补录，不影响六个 JSON 的独立加载。
 

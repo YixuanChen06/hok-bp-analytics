@@ -5,6 +5,8 @@ import {
   ChartScatter,
   Network,
   History,
+  Activity,
+  Shield,
   Moon,
   Sun,
 } from "lucide-react";
@@ -13,8 +15,16 @@ import type { Data, Case } from "./types/schema";
 import { Simulator } from "./Simulator";
 import { Meta, Graph, Replay } from "./Views";
 import "./style.css";
-const tabs = ["BP 模拟器", "版本生态", "克制图谱", "失误复盘"];
-const icons = [Swords, ChartScatter, Network, History];
+import { Extension } from "./Extension";
+const tabs = [
+  "BP 模拟器",
+  "版本生态",
+  "克制图谱",
+  "失误复盘",
+  "Ban 与残差",
+  "局内复盘",
+];
+const icons = [Swords, ChartScatter, Network, History, Shield, Activity];
 const files: (keyof Data)[] = [
   "heroes_meta",
   "model_weights",
@@ -164,6 +174,7 @@ function App() {
               }}
             />
           )}
+          {tab >= 4 && <Extension key={tab} ingame={tab === 5} />}
         </main>
       </div>
     </ctx.Provider>

@@ -25,10 +25,10 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run build
-      - name: Verify six production datasets
+      - name: Verify nine static datasets
         run: |
           mkdir -p dist/data
-          for file in heroes_meta model_weights meta_by_season pairwise_lookup team_elo_timeline blunder_cases; do
+          for file in heroes_meta model_weights meta_by_season pairwise_lookup team_elo_timeline blunder_cases ban_and_residual ingame_wpa replay_timeline; do
             test -s data/$file.json
             test -s dist/data/$file.json || cp data/$file.json dist/data/
             cmp data/$file.json dist/data/$file.json
@@ -55,7 +55,7 @@ jobs:
         env:
           BASE: ${{ steps.deployment.outputs.page_url }}
         run: |
-          for file in heroes_meta model_weights meta_by_season pairwise_lookup team_elo_timeline blunder_cases; do
+          for file in heroes_meta model_weights meta_by_season pairwise_lookup team_elo_timeline blunder_cases ban_and_residual ingame_wpa replay_timeline; do
             curl --fail --retry 5 --retry-all-errors -sSL "${BASE%/}/data/$file.json" -o "$file.json"
             node -e 'JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"))' "$file.json"
           done

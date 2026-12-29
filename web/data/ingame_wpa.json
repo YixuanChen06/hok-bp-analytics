@@ -1,0 +1,1 @@
+{"meta": {"is_demo": true, "games": 0, "series": 0, "nodes": 0, "minimum": 20, "method": "GroupKFold 5 / OOF M1"}, "model_eval_by_bucket": [], "gamma_decay": [], "wpa_events": [], "decision_stratified_table": [], "ipw": []}

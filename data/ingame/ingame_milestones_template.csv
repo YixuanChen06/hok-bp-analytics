@@ -1,0 +1,1 @@
+match_id,series_id,tournament,match_date,t_sec,event_type,blue_gold,red_gold,blue_towers,red_towers,blue_kills,red_kills,blue_alive,red_alive,blue_dragons,red_dragons,decision_id,decision_side,decision_action,outcome_y_blue,is_verified

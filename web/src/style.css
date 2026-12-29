@@ -1217,3 +1217,59 @@ th svg {
     margin: 14px 1px 9px;
   }
 }
+.labs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  padding: 20px 0 48px;
+}
+.labs .card {
+  padding: 22px;
+}
+.labs h2 {
+  font-size: 17px;
+  font-weight: 650;
+  margin-bottom: 14px;
+}
+.labs strong {
+  color: var(--blue);
+  font-size: 25px;
+  margin-right: 10px;
+}
+.labs p,
+.labs small {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 6px 0;
+}
+.labs select {
+  max-width: 100%;
+  margin: 0 6px 6px 0;
+}
+.labs .weak {
+  color: var(--hint);
+}
+@media (max-width: 1370px) {
+  .nav {
+    height: auto;
+    flex-wrap: wrap;
+    padding-top: 10px;
+  }
+  .nav nav {
+    order: 3;
+    overflow-x: auto;
+    width: 100%;
+    height: 48px;
+    justify-content: safe center;
+  }
+  .nav nav button {
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+}
+@media (max-width: 1023px) {
+  .labs {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
