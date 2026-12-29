@@ -2,7 +2,7 @@
 
 基于 28 项职业赛事的 **9,662 个常规小局**，用动态战队 Elo 控制可观测的实力差异，再把赛前预测拆成选边、战队实力、单英雄、队内协同和跨队克制五项。离线模型与纯静态看板共同回答三个问题：控制战队实力后，哪些热门英雄值得复盘？交互项与后校准能否改善预测？同一手换人，模型给出的增益有多稳健？
 
-**v2.0 · 局内复盘 Beta** · 基线标签 `v1.0-bp-only` · [看板演示](docs/demo.gif) · [发布前审计](reports/release_audit/README.md) · [发布说明](docs/publishing.md)
+[在线交互看板](https://yixuanchen06.github.io/hok-bp-analytics/) · **v2.0 · 局内复盘 Beta** · 基线标签 `v1.0-bp-only` · [看板演示](docs/demo.gif) · [发布前审计](reports/release_audit/README.md) · [发布说明](docs/publishing.md)
 - **核心指标快照**：常规小局 `9,662` ｜ 基线 `M0 Log-Loss 0.670563` ｜ 最佳单英雄 `M1 Log-Loss 0.667374` ｜ 交互归因 `M2a Log-Loss 0.670233` ｜ Python/TS 双端对账最大误差 `2.78 × 10⁻¹⁷`
 
 ![BP 决策模拟器主界面](docs/dashboard.png)
