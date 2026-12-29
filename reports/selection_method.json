@@ -1,0 +1,19 @@
+{
+  "commit": "bca86f8",
+  "method": "paired series cluster bootstrap, centered max absolute deviation, unstudentized simultaneous intervals",
+  "replicates": 5000,
+  "seed": 42,
+  "level": 0.95,
+  "reference_days": 365,
+  "alternative_days": [
+    14,
+    20,
+    30,
+    60,
+    90,
+    180
+  ],
+  "unit": "match_id (series in reports/oof.csv)",
+  "pointwise_replicates": 500,
+  "refit": false
+}
