@@ -1,0 +1,2594 @@
+{
+  "cases": [
+    {
+      "case_id": "1054884368_44_1792325736",
+      "season_id": "20260004",
+      "tournament": "2026年KPL年度总决赛",
+      "match_date": "2026-10-18",
+      "series_info": "2026101802 擂台赛 Bo5 G1",
+      "blue_team": "北京JDG",
+      "red_team": "长沙TES.A",
+      "winner": "blue",
+      "elo_diff": 151.35658804279387,
+      "is_global_bp_game": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "phase": 1,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "107",
+          "role": "jungle",
+          "blue_win_prob": 0.6629940580450517,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 2,
+          "phase": 1,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "525",
+          "role": "support",
+          "blue_win_prob": 0.6629940580450517,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 3,
+          "phase": 1,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "531",
+          "role": "jungle",
+          "blue_win_prob": 0.6629940580450517,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 4,
+          "phase": 1,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "509",
+          "role": "support",
+          "blue_win_prob": 0.6629940580450517,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 5,
+          "phase": 2,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "521",
+          "role": "mid",
+          "blue_win_prob": 0.668585973392931,
+          "pure_bp_delta": 0.005591915347879284,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 6,
+          "phase": 2,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "312",
+          "role": "mid",
+          "blue_win_prob": 0.6545514179916686,
+          "pure_bp_delta": -0.014034555401262416,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 7,
+          "phase": 2,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "171",
+          "role": "support",
+          "blue_win_prob": 0.64988087416669,
+          "pure_bp_delta": -0.004670543824978557,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 8,
+          "phase": 2,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "577",
+          "role": "support",
+          "blue_win_prob": 0.6197323732977831,
+          "pure_bp_delta": -0.03014850086890697,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 9,
+          "phase": 2,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "536",
+          "role": "top",
+          "blue_win_prob": 0.6155804398418332,
+          "pure_bp_delta": -0.0041519334559498855,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 10,
+          "phase": 2,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "128",
+          "role": "top",
+          "blue_win_prob": 0.603352177260732,
+          "pure_bp_delta": -0.012228262581101212,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 11,
+          "phase": 3,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "517",
+          "role": "jungle",
+          "blue_win_prob": 0.603352177260732,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 12,
+          "phase": 3,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "533",
+          "role": "jungle",
+          "blue_win_prob": 0.603352177260732,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 13,
+          "phase": 3,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "163",
+          "role": "jungle",
+          "blue_win_prob": 0.603352177260732,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 14,
+          "phase": 3,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "548",
+          "role": "adc",
+          "blue_win_prob": 0.603352177260732,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 15,
+          "phase": 3,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "502",
+          "role": "jungle",
+          "blue_win_prob": 0.603352177260732,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 16,
+          "phase": 3,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "126",
+          "role": "jungle",
+          "blue_win_prob": 0.603352177260732,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 17,
+          "phase": 4,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "581",
+          "role": "jungle",
+          "blue_win_prob": 0.5891333298118593,
+          "pure_bp_delta": -0.014218847448872696,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 18,
+          "phase": 4,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "511",
+          "role": "top",
+          "blue_win_prob": 0.5492402063284617,
+          "pure_bp_delta": -0.039893123483397575,
+          "is_blunder": true
+        },
+        {
+          "step_idx": 19,
+          "phase": 4,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "196",
+          "role": "adc",
+          "blue_win_prob": 0.5380484950411263,
+          "pure_bp_delta": -0.011191711287335426,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 20,
+          "phase": 4,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "545",
+          "role": "adc",
+          "blue_win_prob": 0.5391886208131155,
+          "pure_bp_delta": 0.0011401257719891866,
+          "is_blunder": false
+        }
+      ],
+      "blunder_summary": {
+        "step_idx": 18,
+        "actual_hero_id": "511",
+        "actual_win_prob": 0.5492402063284617,
+        "alternatives": [
+          {
+            "hero_id": "140",
+            "predicted_win_prob": 0.6672235297797944,
+            "gain_pp": 11.798332345133266,
+            "reason_tag": "同分路·当前阵容评分"
+          },
+          {
+            "hero_id": "514",
+            "predicted_win_prob": 0.6298378100990802,
+            "gain_pp": 8.059760377061853,
+            "reason_tag": "同分路·当前阵容评分"
+          },
+          {
+            "hero_id": "139",
+            "predicted_win_prob": 0.6192035829813873,
+            "gain_pp": 6.996337665292563,
+            "reason_tag": "同分路·当前阵容评分"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "1054884368_27_1792145373",
+      "season_id": "20260004",
+      "tournament": "2026年KPL年度总决赛",
+      "match_date": "2026-10-16",
+      "series_info": "2026101601 擂台赛 Bo5 G3",
+      "blue_team": "北京WB",
+      "red_team": "南通Hero久竞",
+      "winner": "blue",
+      "elo_diff": 15.160935952254931,
+      "is_global_bp_game": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "phase": 1,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "521",
+          "role": "mid",
+          "blue_win_prob": 0.5047459646505464,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 2,
+          "phase": 1,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "107",
+          "role": "jungle",
+          "blue_win_prob": 0.5047459646505464,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 3,
+          "phase": 1,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "509",
+          "role": "support",
+          "blue_win_prob": 0.5047459646505464,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 4,
+          "phase": 1,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "525",
+          "role": "support",
+          "blue_win_prob": 0.5047459646505464,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 5,
+          "phase": 2,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "519",
+          "role": "adc",
+          "blue_win_prob": 0.5077151584463921,
+          "pure_bp_delta": 0.0029691937958457038,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 6,
+          "phase": 2,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "536",
+          "role": "top",
+          "blue_win_prob": 0.5074768635206497,
+          "pure_bp_delta": -0.00023829492574245492,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 7,
+          "phase": 2,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "186",
+          "role": "support",
+          "blue_win_prob": 0.4902657269627491,
+          "pure_bp_delta": -0.017211136557900575,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 8,
+          "phase": 2,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "531",
+          "role": "jungle",
+          "blue_win_prob": 0.5120340824409984,
+          "pure_bp_delta": 0.021768355478249235,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 9,
+          "phase": 2,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "194",
+          "role": "support",
+          "blue_win_prob": 0.50761431703046,
+          "pure_bp_delta": -0.0044197654105383455,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 10,
+          "phase": 2,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "581",
+          "role": "jungle",
+          "blue_win_prob": 0.4811065364093425,
+          "pure_bp_delta": -0.026507780621117527,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 11,
+          "phase": 3,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "503",
+          "role": "top",
+          "blue_win_prob": 0.4811065364093425,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 12,
+          "phase": 3,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "136",
+          "role": "mid",
+          "blue_win_prob": 0.4811065364093425,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 13,
+          "phase": 3,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "527",
+          "role": "top",
+          "blue_win_prob": 0.4811065364093425,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 14,
+          "phase": 3,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "174",
+          "role": "adc",
+          "blue_win_prob": 0.4811065364093425,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 15,
+          "phase": 3,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "312",
+          "role": "mid",
+          "blue_win_prob": 0.4811065364093425,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 16,
+          "phase": 3,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "157",
+          "role": "mid",
+          "blue_win_prob": 0.4811065364093425,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 17,
+          "phase": 4,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "142",
+          "role": "mid",
+          "blue_win_prob": 0.503695031046066,
+          "pure_bp_delta": 0.022588494636723577,
+          "is_blunder": true
+        },
+        {
+          "step_idx": 18,
+          "phase": 4,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "140",
+          "role": "top",
+          "blue_win_prob": 0.5738932369776337,
+          "pure_bp_delta": 0.07019820593156767,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 19,
+          "phase": 4,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "106",
+          "role": "mid",
+          "blue_win_prob": 0.5550790504784551,
+          "pure_bp_delta": -0.018814186499178653,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 20,
+          "phase": 4,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "196",
+          "role": "adc",
+          "blue_win_prob": 0.5584128163565983,
+          "pure_bp_delta": 0.003333765878143269,
+          "is_blunder": false
+        }
+      ],
+      "blunder_summary": {
+        "step_idx": 17,
+        "actual_hero_id": "142",
+        "actual_win_prob": 0.49630496895393394,
+        "alternatives": [
+          {
+            "hero_id": "179",
+            "predicted_win_prob": 0.5971037407429244,
+            "gain_pp": 10.079877178899043,
+            "reason_tag": "同分路·当前阵容评分"
+          },
+          {
+            "hero_id": "127",
+            "predicted_win_prob": 0.5530926322727591,
+            "gain_pp": 5.678766331882512,
+            "reason_tag": "同分路·当前阵容评分"
+          },
+          {
+            "hero_id": "152",
+            "predicted_win_prob": 0.533457358647729,
+            "gain_pp": 3.7152389693795085,
+            "reason_tag": "同分路·当前阵容评分"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "1054884368_56_1791011726",
+      "season_id": "20260004",
+      "tournament": "2026年KPL年度总决赛",
+      "match_date": "2026-10-03",
+      "series_info": "2026100301 擂台赛 Bo5 G3",
+      "blue_team": "北京WB",
+      "red_team": "杭州LGD.NBW",
+      "winner": "blue",
+      "elo_diff": 87.26208599720235,
+      "is_global_bp_game": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "phase": 1,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "136",
+          "role": "mid",
+          "blue_win_prob": 0.5907717757297647,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 2,
+          "phase": 1,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "525",
+          "role": "support",
+          "blue_win_prob": 0.5907717757297647,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 3,
+          "phase": 1,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "175",
+          "role": "support",
+          "blue_win_prob": 0.5907717757297647,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 4,
+          "phase": 1,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "509",
+          "role": "support",
+          "blue_win_prob": 0.5907717757297647,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 5,
+          "phase": 2,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "140",
+          "role": "top",
+          "blue_win_prob": 0.6261626027065532,
+          "pure_bp_delta": 0.035390826976788525,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 6,
+          "phase": 2,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "177",
+          "role": "adc",
+          "blue_win_prob": 0.6264074005118885,
+          "pure_bp_delta": 0.00024479780533526174,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 7,
+          "phase": 2,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "186",
+          "role": "support",
+          "blue_win_prob": 0.6084570402536411,
+          "pure_bp_delta": -0.017950360258247366,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 8,
+          "phase": 2,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "548",
+          "role": "adc",
+          "blue_win_prob": 0.6463497943225527,
+          "pure_bp_delta": 0.03789275406891157,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 9,
+          "phase": 2,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "194",
+          "role": "support",
+          "blue_win_prob": 0.6387834662649509,
+          "pure_bp_delta": -0.007566328057601823,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 10,
+          "phase": 2,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "537",
+          "role": "top",
+          "blue_win_prob": 0.6275931066011649,
+          "pure_bp_delta": -0.01119035966378601,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 11,
+          "phase": 3,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "502",
+          "role": "jungle",
+          "blue_win_prob": 0.6275931066011649,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 12,
+          "phase": 3,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "180",
+          "role": "jungle",
+          "blue_win_prob": 0.6275931066011649,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 13,
+          "phase": 3,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "179",
+          "role": "mid",
+          "blue_win_prob": 0.6275931066011649,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 14,
+          "phase": 3,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "531",
+          "role": "jungle",
+          "blue_win_prob": 0.6275931066011649,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 15,
+          "phase": 3,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "517",
+          "role": "jungle",
+          "blue_win_prob": 0.6275931066011649,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 16,
+          "phase": 3,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "518",
+          "role": "top",
+          "blue_win_prob": 0.6275931066011649,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 17,
+          "phase": 4,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "157",
+          "role": "mid",
+          "blue_win_prob": 0.6267181097311418,
+          "pure_bp_delta": -0.0008749968700230148,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 18,
+          "phase": 4,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "515",
+          "role": "mid",
+          "blue_win_prob": 0.6299926360756165,
+          "pure_bp_delta": 0.003274526344474671,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 19,
+          "phase": 4,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "533",
+          "role": "jungle",
+          "blue_win_prob": 0.5958831923021666,
+          "pure_bp_delta": -0.03410944377344993,
+          "is_blunder": true
+        },
+        {
+          "step_idx": 20,
+          "phase": 4,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "193",
+          "role": "jungle",
+          "blue_win_prob": 0.564082419384038,
+          "pure_bp_delta": -0.03180077291812855,
+          "is_blunder": false
+        }
+      ],
+      "blunder_summary": {
+        "step_idx": 19,
+        "actual_hero_id": "533",
+        "actual_win_prob": 0.5958831923021666,
+        "alternatives": [
+          {
+            "hero_id": "107",
+            "predicted_win_prob": 0.6964794941786059,
+            "gain_pp": 10.059630187643931,
+            "reason_tag": "同分路·当前阵容评分"
+          },
+          {
+            "hero_id": "178",
+            "predicted_win_prob": 0.6617857429934295,
+            "gain_pp": 6.590255069126294,
+            "reason_tag": "同分路·当前阵容评分"
+          },
+          {
+            "hero_id": "163",
+            "predicted_win_prob": 0.6602396771176268,
+            "gain_pp": 6.4356484815460195,
+            "reason_tag": "同分路·当前阵容评分"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "1054884368_79_1791121886",
+      "season_id": "20260004",
+      "tournament": "2026年KPL年度总决赛",
+      "match_date": "2026-10-04",
+      "series_info": "2026100403 擂台赛 Bo5 G3",
+      "blue_team": "成都AG超玩会",
+      "red_team": "济南RW侠",
+      "winner": "blue",
+      "elo_diff": 52.678994741645056,
+      "is_global_bp_game": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "phase": 1,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "509",
+          "role": "support",
+          "blue_win_prob": 0.549872855896028,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 2,
+          "phase": 1,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "521",
+          "role": "mid",
+          "blue_win_prob": 0.549872855896028,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 3,
+          "phase": 1,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "140",
+          "role": "top",
+          "blue_win_prob": 0.549872855896028,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 4,
+          "phase": 1,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "525",
+          "role": "support",
+          "blue_win_prob": 0.549872855896028,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 5,
+          "phase": 2,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "519",
+          "role": "adc",
+          "blue_win_prob": 0.5528111984633578,
+          "pure_bp_delta": 0.0029383425673298325,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 6,
+          "phase": 2,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "518",
+          "role": "top",
+          "blue_win_prob": 0.5563157956459419,
+          "pure_bp_delta": 0.0035045971825841127,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 7,
+          "phase": 2,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "106",
+          "role": "mid",
+          "blue_win_prob": 0.541036504146509,
+          "pure_bp_delta": -0.015279291499432968,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 8,
+          "phase": 2,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "537",
+          "role": "top",
+          "blue_win_prob": 0.5094343484336276,
+          "pure_bp_delta": -0.031602155712881386,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 9,
+          "phase": 2,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "577",
+          "role": "support",
+          "blue_win_prob": 0.4790399798505266,
+          "pure_bp_delta": -0.03039436858310096,
+          "is_blunder": true
+        },
+        {
+          "step_idx": 10,
+          "phase": 2,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "175",
+          "role": "support",
+          "blue_win_prob": 0.4088179274656245,
+          "pure_bp_delta": -0.07022205238490209,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 11,
+          "phase": 3,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "193",
+          "role": "jungle",
+          "blue_win_prob": 0.4088179274656245,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 12,
+          "phase": 3,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "120",
+          "role": "top",
+          "blue_win_prob": 0.4088179274656245,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 13,
+          "phase": 3,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "126",
+          "role": "jungle",
+          "blue_win_prob": 0.4088179274656245,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 14,
+          "phase": 3,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "584",
+          "role": "adc",
+          "blue_win_prob": 0.4088179274656245,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 15,
+          "phase": 3,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "533",
+          "role": "jungle",
+          "blue_win_prob": 0.4088179274656245,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 16,
+          "phase": 3,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "107",
+          "role": "jungle",
+          "blue_win_prob": 0.4088179274656245,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 17,
+          "phase": 4,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "196",
+          "role": "adc",
+          "blue_win_prob": 0.4171978153251118,
+          "pure_bp_delta": 0.00837988785948729,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 18,
+          "phase": 4,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "531",
+          "role": "jungle",
+          "blue_win_prob": 0.45166278444773345,
+          "pure_bp_delta": 0.03446496912262165,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 19,
+          "phase": 4,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "138",
+          "role": "mid",
+          "blue_win_prob": 0.4516627455041452,
+          "pure_bp_delta": -3.8943588243078864e-08,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 20,
+          "phase": 4,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "502",
+          "role": "jungle",
+          "blue_win_prob": 0.4536326244296461,
+          "pure_bp_delta": 0.0019698789255008786,
+          "is_blunder": false
+        }
+      ],
+      "blunder_summary": {
+        "step_idx": 9,
+        "actual_hero_id": "577",
+        "actual_win_prob": 0.4790399798505266,
+        "alternatives": [
+          {
+            "hero_id": "175",
+            "predicted_win_prob": 0.5750731766370186,
+            "gain_pp": 9.603319678649203,
+            "reason_tag": "同分路·当前阵容评分"
+          },
+          {
+            "hero_id": "550",
+            "predicted_win_prob": 0.5467028061381644,
+            "gain_pp": 6.766282628763776,
+            "reason_tag": "同分路·当前阵容评分"
+          },
+          {
+            "hero_id": "113",
+            "predicted_win_prob": 0.5294360443129149,
+            "gain_pp": 5.039606446238832,
+            "reason_tag": "同分路·当前阵容评分"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "1054884368_145_1791722547",
+      "season_id": "20260004",
+      "tournament": "2026年KPL年度总决赛",
+      "match_date": "2026-10-11",
+      "series_info": "2026101102 擂台赛 Bo5 G1",
+      "blue_team": "成都AG超玩会",
+      "red_team": "长沙TES.A",
+      "winner": "red",
+      "elo_diff": -7.26555653419814,
+      "is_global_bp_game": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "phase": 1,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "519",
+          "role": "adc",
+          "blue_win_prob": 0.4776868738067147,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 2,
+          "phase": 1,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "525",
+          "role": "support",
+          "blue_win_prob": 0.4776868738067147,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 3,
+          "phase": 1,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "107",
+          "role": "jungle",
+          "blue_win_prob": 0.4776868738067147,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 4,
+          "phase": 1,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "509",
+          "role": "support",
+          "blue_win_prob": 0.4776868738067147,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 5,
+          "phase": 2,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "521",
+          "role": "mid",
+          "blue_win_prob": 0.4839603241993791,
+          "pure_bp_delta": 0.006273450392664415,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 6,
+          "phase": 2,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "312",
+          "role": "mid",
+          "blue_win_prob": 0.4683247369467548,
+          "pure_bp_delta": -0.015635587252624317,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 7,
+          "phase": 2,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "171",
+          "role": "support",
+          "blue_win_prob": 0.4632012403798842,
+          "pure_bp_delta": -0.005123496566870611,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 8,
+          "phase": 2,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "577",
+          "role": "support",
+          "blue_win_prob": 0.43105088706889244,
+          "pure_bp_delta": -0.03215035331099175,
+          "is_blunder": true
+        },
+        {
+          "step_idx": 9,
+          "phase": 2,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "193",
+          "role": "jungle",
+          "blue_win_prob": 0.4337829857403408,
+          "pure_bp_delta": 0.0027320986714483575,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 10,
+          "phase": 2,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "126",
+          "role": "jungle",
+          "blue_win_prob": 0.4543081633384584,
+          "pure_bp_delta": 0.020525177598117617,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 11,
+          "phase": 3,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "140",
+          "role": "top",
+          "blue_win_prob": 0.4543081633384584,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 12,
+          "phase": 3,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "536",
+          "role": "top",
+          "blue_win_prob": 0.4543081633384584,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 13,
+          "phase": 3,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "548",
+          "role": "adc",
+          "blue_win_prob": 0.4543081633384584,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 14,
+          "phase": 3,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "121",
+          "role": "top",
+          "blue_win_prob": 0.4543081633384584,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 15,
+          "phase": 3,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "584",
+          "role": "adc",
+          "blue_win_prob": 0.4543081633384584,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 16,
+          "phase": 3,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "128",
+          "role": "top",
+          "blue_win_prob": 0.4543081633384584,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 17,
+          "phase": 4,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "196",
+          "role": "adc",
+          "blue_win_prob": 0.4618863683655814,
+          "pure_bp_delta": 0.007578205027122975,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 18,
+          "phase": 4,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "545",
+          "role": "adc",
+          "blue_win_prob": 0.45787479292653016,
+          "pure_bp_delta": -0.004011575439051229,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 19,
+          "phase": 4,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "503",
+          "role": "top",
+          "blue_win_prob": 0.464303286848453,
+          "pure_bp_delta": 0.006428493921922851,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 20,
+          "phase": 4,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "558",
+          "role": "top",
+          "blue_win_prob": 0.5013830981714393,
+          "pure_bp_delta": 0.03707981132298632,
+          "is_blunder": false
+        }
+      ],
+      "blunder_summary": {
+        "step_idx": 8,
+        "actual_hero_id": "577",
+        "actual_win_prob": 0.43105088706889244,
+        "alternatives": [
+          {
+            "hero_id": "175",
+            "predicted_win_prob": 0.525610289883246,
+            "gain_pp": 9.455940281435355,
+            "reason_tag": "同分路·当前阵容评分"
+          },
+          {
+            "hero_id": "550",
+            "predicted_win_prob": 0.4909470070937361,
+            "gain_pp": 5.9896120024843675,
+            "reason_tag": "同分路·当前阵容评分"
+          },
+          {
+            "hero_id": "186",
+            "predicted_win_prob": 0.49011891173937056,
+            "gain_pp": 5.906802467047811,
+            "reason_tag": "同分路·当前阵容评分"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "1054884368_107_1791355376",
+      "season_id": "20260004",
+      "tournament": "2026年KPL年度总决赛",
+      "match_date": "2026-10-07",
+      "series_info": "2026100701 擂台赛 Bo5 G2",
+      "blue_team": "KSG",
+      "red_team": "长沙TES.A",
+      "winner": "blue",
+      "elo_diff": -89.06705549932576,
+      "is_global_bp_game": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "phase": 1,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "107",
+          "role": "jungle",
+          "blue_win_prob": 0.38123098390483184,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 2,
+          "phase": 1,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "525",
+          "role": "support",
+          "blue_win_prob": 0.38123098390483184,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 3,
+          "phase": 1,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "531",
+          "role": "jungle",
+          "blue_win_prob": 0.38123098390483184,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 4,
+          "phase": 1,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "521",
+          "role": "mid",
+          "blue_win_prob": 0.38123098390483184,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 5,
+          "phase": 2,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "140",
+          "role": "top",
+          "blue_win_prob": 0.4168557804583598,
+          "pure_bp_delta": 0.03562479655352796,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 6,
+          "phase": 2,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "194",
+          "role": "support",
+          "blue_win_prob": 0.40395990741094345,
+          "pure_bp_delta": -0.01289587304741635,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 7,
+          "phase": 2,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "312",
+          "role": "mid",
+          "blue_win_prob": 0.3917332096734592,
+          "pure_bp_delta": -0.012226697737484249,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 8,
+          "phase": 2,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "112",
+          "role": "adc",
+          "blue_win_prob": 0.38943010926541366,
+          "pure_bp_delta": -0.002303100408045544,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 9,
+          "phase": 2,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "509",
+          "role": "support",
+          "blue_win_prob": 0.4126171958663537,
+          "pure_bp_delta": 0.023187086600940043,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 10,
+          "phase": 2,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "548",
+          "role": "adc",
+          "blue_win_prob": 0.39188588317860107,
+          "pure_bp_delta": -0.020731312687752634,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 11,
+          "phase": 3,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "511",
+          "role": "top",
+          "blue_win_prob": 0.39188588317860107,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 12,
+          "phase": 3,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "180",
+          "role": "jungle",
+          "blue_win_prob": 0.39188588317860107,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 13,
+          "phase": 3,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "157",
+          "role": "mid",
+          "blue_win_prob": 0.39188588317860107,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 14,
+          "phase": 3,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "549",
+          "role": "jungle",
+          "blue_win_prob": 0.39188588317860107,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 15,
+          "phase": 3,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "142",
+          "role": "mid",
+          "blue_win_prob": 0.39188588317860107,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 16,
+          "phase": 3,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "542",
+          "role": "jungle",
+          "blue_win_prob": 0.39188588317860107,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 17,
+          "phase": 4,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "134",
+          "role": "top",
+          "blue_win_prob": 0.39698713760973714,
+          "pure_bp_delta": 0.005101254431136071,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 18,
+          "phase": 4,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "515",
+          "role": "mid",
+          "blue_win_prob": 0.3745616991920446,
+          "pure_bp_delta": -0.022425438417692567,
+          "is_blunder": true
+        },
+        {
+          "step_idx": 19,
+          "phase": 4,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "193",
+          "role": "jungle",
+          "blue_win_prob": 0.40216806550960715,
+          "pure_bp_delta": 0.02760636631756258,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 20,
+          "phase": 4,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "162",
+          "role": "jungle",
+          "blue_win_prob": 0.4000950164055276,
+          "pure_bp_delta": -0.0020730491040795718,
+          "is_blunder": false
+        }
+      ],
+      "blunder_summary": {
+        "step_idx": 18,
+        "actual_hero_id": "515",
+        "actual_win_prob": 0.3745616991920446,
+        "alternatives": [
+          {
+            "hero_id": "179",
+            "predicted_win_prob": 0.46862791770739676,
+            "gain_pp": 9.406621851535219,
+            "reason_tag": "同分路·当前阵容评分"
+          },
+          {
+            "hero_id": "127",
+            "predicted_win_prob": 0.436523097790281,
+            "gain_pp": 6.19613985982364,
+            "reason_tag": "同分路·当前阵容评分"
+          },
+          {
+            "hero_id": "152",
+            "predicted_win_prob": 0.409596306424227,
+            "gain_pp": 3.5034607232182435,
+            "reason_tag": "同分路·当前阵容评分"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "1054884368_8_1792576862",
+      "season_id": "20260004",
+      "tournament": "2026年KPL年度总决赛",
+      "match_date": "2026-10-21",
+      "series_info": "2026102101 突围赛 Bo7 G1",
+      "blue_team": "长沙TES.A",
+      "red_team": "成都AG超玩会",
+      "winner": "red",
+      "elo_diff": -20.380093920270156,
+      "is_global_bp_game": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "phase": 1,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "171",
+          "role": "support",
+          "blue_win_prob": 0.4619136257943938,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 2,
+          "phase": 1,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "525",
+          "role": "support",
+          "blue_win_prob": 0.4619136257943938,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 3,
+          "phase": 1,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "194",
+          "role": "support",
+          "blue_win_prob": 0.4619136257943938,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 4,
+          "phase": 1,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "521",
+          "role": "mid",
+          "blue_win_prob": 0.4619136257943938,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 5,
+          "phase": 2,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "509",
+          "role": "support",
+          "blue_win_prob": 0.5024197644716505,
+          "pure_bp_delta": 0.040506138677256665,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 6,
+          "phase": 2,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "175",
+          "role": "support",
+          "blue_win_prob": 0.460205393008862,
+          "pure_bp_delta": -0.0422143714627885,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 7,
+          "phase": 2,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "106",
+          "role": "mid",
+          "blue_win_prob": 0.4756809045545084,
+          "pure_bp_delta": 0.015475511545646414,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 8,
+          "phase": 2,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "155",
+          "role": "adc",
+          "blue_win_prob": 0.5217126969539319,
+          "pure_bp_delta": 0.046031792399423455,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 9,
+          "phase": 2,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "140",
+          "role": "top",
+          "blue_win_prob": 0.5987982717185499,
+          "pure_bp_delta": 0.07708557476461808,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 10,
+          "phase": 2,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "581",
+          "role": "jungle",
+          "blue_win_prob": 0.6203537763374501,
+          "pure_bp_delta": 0.021555504618900212,
+          "is_blunder": true
+        },
+        {
+          "step_idx": 11,
+          "phase": 3,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "531",
+          "role": "jungle",
+          "blue_win_prob": 0.6203537763374501,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 12,
+          "phase": 3,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "519",
+          "role": "adc",
+          "blue_win_prob": 0.6203537763374501,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 13,
+          "phase": 3,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "126",
+          "role": "jungle",
+          "blue_win_prob": 0.6203537763374501,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 14,
+          "phase": 3,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "196",
+          "role": "adc",
+          "blue_win_prob": 0.6203537763374501,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 15,
+          "phase": 3,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "142",
+          "role": "mid",
+          "blue_win_prob": 0.6203537763374501,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 16,
+          "phase": 3,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "545",
+          "role": "adc",
+          "blue_win_prob": 0.6203537763374501,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 17,
+          "phase": 4,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "548",
+          "role": "adc",
+          "blue_win_prob": 0.6019752053387407,
+          "pure_bp_delta": -0.01837857099870943,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 18,
+          "phase": 4,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "193",
+          "role": "jungle",
+          "blue_win_prob": 0.5836142918349423,
+          "pure_bp_delta": -0.018360913503798426,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 19,
+          "phase": 4,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "197",
+          "role": "mid",
+          "blue_win_prob": 0.5493628663580729,
+          "pure_bp_delta": -0.034251425476869435,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 20,
+          "phase": 4,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "558",
+          "role": "top",
+          "blue_win_prob": 0.5699377698125547,
+          "pure_bp_delta": 0.020574903454481874,
+          "is_blunder": false
+        }
+      ],
+      "blunder_summary": {
+        "step_idx": 10,
+        "actual_hero_id": "581",
+        "actual_win_prob": 0.3796462236625499,
+        "alternatives": [
+          {
+            "hero_id": "107",
+            "predicted_win_prob": 0.47313647233086326,
+            "gain_pp": 9.349024866831336,
+            "reason_tag": "同分路·当前阵容评分"
+          },
+          {
+            "hero_id": "163",
+            "predicted_win_prob": 0.43520689466362505,
+            "gain_pp": 5.556067100107515,
+            "reason_tag": "同分路·当前阵容评分"
+          },
+          {
+            "hero_id": "176",
+            "predicted_win_prob": 0.4329033127573738,
+            "gain_pp": 5.32570890948239,
+            "reason_tag": "同分路·当前阵容评分"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "1054884368_9_1791980761",
+      "season_id": "20260004",
+      "tournament": "2026年KPL年度总决赛",
+      "match_date": "2026-10-14",
+      "series_info": "2026101402 擂台赛 Bo5 G2",
+      "blue_team": "杭州LGD.NBW",
+      "red_team": "重庆狼队",
+      "winner": "blue",
+      "elo_diff": -138.9405251012015,
+      "is_global_bp_game": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "phase": 1,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "509",
+          "role": "support",
+          "blue_win_prob": 0.3262571273963847,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 2,
+          "phase": 1,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "525",
+          "role": "support",
+          "blue_win_prob": 0.3262571273963847,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 3,
+          "phase": 1,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "312",
+          "role": "mid",
+          "blue_win_prob": 0.3262571273963847,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 4,
+          "phase": 1,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "521",
+          "role": "mid",
+          "blue_win_prob": 0.3262571273963847,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 5,
+          "phase": 2,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "519",
+          "role": "adc",
+          "blue_win_prob": 0.3288735841864869,
+          "pure_bp_delta": 0.002616456790102195,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 6,
+          "phase": 2,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "140",
+          "role": "top",
+          "blue_win_prob": 0.3106726231655527,
+          "pure_bp_delta": -0.01820096102093416,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 7,
+          "phase": 2,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "577",
+          "role": "support",
+          "blue_win_prob": 0.3234931623816371,
+          "pure_bp_delta": 0.012820539216084392,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 8,
+          "phase": 2,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "518",
+          "role": "top",
+          "blue_win_prob": 0.3069500050953309,
+          "pure_bp_delta": -0.01654315728630623,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 9,
+          "phase": 2,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "194",
+          "role": "support",
+          "blue_win_prob": 0.321683855319585,
+          "pure_bp_delta": 0.014733850224254108,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 10,
+          "phase": 2,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "196",
+          "role": "adc",
+          "blue_win_prob": 0.33047067684632914,
+          "pure_bp_delta": 0.008786821526744149,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 11,
+          "phase": 3,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "157",
+          "role": "mid",
+          "blue_win_prob": 0.33047067684632914,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 12,
+          "phase": 3,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "138",
+          "role": "mid",
+          "blue_win_prob": 0.33047067684632914,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 13,
+          "phase": 3,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "536",
+          "role": "top",
+          "blue_win_prob": 0.33047067684632914,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 14,
+          "phase": 3,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "517",
+          "role": "jungle",
+          "blue_win_prob": 0.33047067684632914,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 15,
+          "phase": 3,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "135",
+          "role": "top",
+          "blue_win_prob": 0.33047067684632914,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 16,
+          "phase": 3,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "142",
+          "role": "mid",
+          "blue_win_prob": 0.33047067684632914,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 17,
+          "phase": 4,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "136",
+          "role": "mid",
+          "blue_win_prob": 0.3635010370433019,
+          "pure_bp_delta": 0.03303036019697275,
+          "is_blunder": true
+        },
+        {
+          "step_idx": 18,
+          "phase": 4,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "148",
+          "role": "mid",
+          "blue_win_prob": 0.36944275337548155,
+          "pure_bp_delta": 0.0059417163321796584,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 19,
+          "phase": 4,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "126",
+          "role": "jungle",
+          "blue_win_prob": 0.34833658627402514,
+          "pure_bp_delta": -0.021106167101456408,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 20,
+          "phase": 4,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "511",
+          "role": "top",
+          "blue_win_prob": 0.3837384726321432,
+          "pure_bp_delta": 0.035401886358118084,
+          "is_blunder": false
+        }
+      ],
+      "blunder_summary": {
+        "step_idx": 17,
+        "actual_hero_id": "136",
+        "actual_win_prob": 0.6364989629566981,
+        "alternatives": [
+          {
+            "hero_id": "179",
+            "predicted_win_prob": 0.7246118910451256,
+            "gain_pp": 8.811292808842753,
+            "reason_tag": "同分路·当前阵容评分"
+          },
+          {
+            "hero_id": "127",
+            "predicted_win_prob": 0.7022229065602058,
+            "gain_pp": 6.572394360350775,
+            "reason_tag": "同分路·当前阵容评分"
+          },
+          {
+            "hero_id": "563",
+            "predicted_win_prob": 0.6779760748884424,
+            "gain_pp": 4.14771119317443,
+            "reason_tag": "同分路·当前阵容评分"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "1054884368_30_1792156499",
+      "season_id": "20260004",
+      "tournament": "2026年KPL年度总决赛",
+      "match_date": "2026-10-16",
+      "series_info": "2026101602 擂台赛 Bo5 G3",
+      "blue_team": "重庆狼队",
+      "red_team": "深圳DYG",
+      "winner": "red",
+      "elo_diff": 226.64916288374638,
+      "is_global_bp_game": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "phase": 1,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "521",
+          "role": "mid",
+          "blue_win_prob": 0.7388980510259983,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 2,
+          "phase": 1,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "509",
+          "role": "support",
+          "blue_win_prob": 0.7388980510259983,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 3,
+          "phase": 1,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "157",
+          "role": "mid",
+          "blue_win_prob": 0.7388980510259983,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 4,
+          "phase": 1,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "525",
+          "role": "support",
+          "blue_win_prob": 0.7388980510259983,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 5,
+          "phase": 2,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "577",
+          "role": "support",
+          "blue_win_prob": 0.7265738485574829,
+          "pure_bp_delta": -0.0123242024685154,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 6,
+          "phase": 2,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "194",
+          "role": "support",
+          "blue_win_prob": 0.72888036158185,
+          "pure_bp_delta": 0.0023065130243671295,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 7,
+          "phase": 2,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "107",
+          "role": "jungle",
+          "blue_win_prob": 0.6752007425795417,
+          "pure_bp_delta": -0.05367961900230833,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 8,
+          "phase": 2,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "140",
+          "role": "top",
+          "blue_win_prob": 0.6887700595524758,
+          "pure_bp_delta": 0.013569316972934176,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 9,
+          "phase": 2,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "517",
+          "role": "jungle",
+          "blue_win_prob": 0.6769590244582427,
+          "pure_bp_delta": -0.011811035094233091,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 10,
+          "phase": 2,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "537",
+          "role": "top",
+          "blue_win_prob": 0.6691324469754488,
+          "pure_bp_delta": -0.007826577482793917,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 11,
+          "phase": 3,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "138",
+          "role": "mid",
+          "blue_win_prob": 0.6691324469754488,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 12,
+          "phase": 3,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "548",
+          "role": "adc",
+          "blue_win_prob": 0.6691324469754488,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 13,
+          "phase": 3,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "136",
+          "role": "mid",
+          "blue_win_prob": 0.6691324469754488,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 14,
+          "phase": 3,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "142",
+          "role": "mid",
+          "blue_win_prob": 0.6691324469754488,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 15,
+          "phase": 3,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "106",
+          "role": "mid",
+          "blue_win_prob": 0.6691324469754488,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 16,
+          "phase": 3,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "519",
+          "role": "adc",
+          "blue_win_prob": 0.6691324469754488,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 17,
+          "phase": 4,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "312",
+          "role": "mid",
+          "blue_win_prob": 0.6448682886514189,
+          "pure_bp_delta": -0.02426415832402995,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 18,
+          "phase": 4,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "196",
+          "role": "adc",
+          "blue_win_prob": 0.639438300735568,
+          "pure_bp_delta": -0.00542998791585092,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 19,
+          "phase": 4,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "515",
+          "role": "mid",
+          "blue_win_prob": 0.6257396774466136,
+          "pure_bp_delta": -0.013698623288954326,
+          "is_blunder": true
+        },
+        {
+          "step_idx": 20,
+          "phase": 4,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "545",
+          "role": "adc",
+          "blue_win_prob": 0.6259552727038051,
+          "pure_bp_delta": 0.0002155952571915032,
+          "is_blunder": false
+        }
+      ],
+      "blunder_summary": {
+        "step_idx": 19,
+        "actual_hero_id": "515",
+        "actual_win_prob": 0.6257396774466136,
+        "alternatives": [
+          {
+            "hero_id": "179",
+            "predicted_win_prob": 0.7123461647920012,
+            "gain_pp": 8.660648734538757,
+            "reason_tag": "同分路·当前阵容评分"
+          },
+          {
+            "hero_id": "127",
+            "predicted_win_prob": 0.6743642382405829,
+            "gain_pp": 4.862456079396926,
+            "reason_tag": "同分路·当前阵容评分"
+          },
+          {
+            "hero_id": "152",
+            "predicted_win_prob": 0.6512884833963465,
+            "gain_pp": 2.5548805949732856,
+            "reason_tag": "同分路·当前阵容评分"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "1054884368_34_1792229739",
+      "season_id": "20260004",
+      "tournament": "2026年KPL年度总决赛",
+      "match_date": "2026-10-17",
+      "series_info": "2026101701 擂台赛 Bo5 G2",
+      "blue_team": "KSG",
+      "red_team": "杭州LGD.NBW",
+      "winner": "blue",
+      "elo_diff": 43.98111651260524,
+      "is_global_bp_game": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "phase": 1,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "175",
+          "role": "support",
+          "blue_win_prob": 0.5394566489876049,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 2,
+          "phase": 1,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "525",
+          "role": "support",
+          "blue_win_prob": 0.5394566489876049,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 3,
+          "phase": 1,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "312",
+          "role": "mid",
+          "blue_win_prob": 0.5394566489876049,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 4,
+          "phase": 1,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "509",
+          "role": "support",
+          "blue_win_prob": 0.5394566489876049,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 5,
+          "phase": 2,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "521",
+          "role": "mid",
+          "blue_win_prob": 0.5456937861397249,
+          "pure_bp_delta": 0.0062371371521199315,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 6,
+          "phase": 2,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "171",
+          "role": "support",
+          "blue_win_prob": 0.5391854632280382,
+          "pure_bp_delta": -0.006508322911686681,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 7,
+          "phase": 2,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "107",
+          "role": "jungle",
+          "blue_win_prob": 0.4810415760718627,
+          "pure_bp_delta": -0.05814388715617547,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 8,
+          "phase": 2,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "128",
+          "role": "top",
+          "blue_win_prob": 0.4918203338340976,
+          "pure_bp_delta": 0.010778757762234914,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 9,
+          "phase": 2,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "577",
+          "role": "support",
+          "blue_win_prob": 0.4631568539340112,
+          "pure_bp_delta": -0.02866347990008644,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 10,
+          "phase": 2,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "121",
+          "role": "top",
+          "blue_win_prob": 0.49696247360365675,
+          "pure_bp_delta": 0.03380561966964557,
+          "is_blunder": true
+        },
+        {
+          "step_idx": 11,
+          "phase": 3,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "199",
+          "role": "adc",
+          "blue_win_prob": 0.49696247360365675,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 12,
+          "phase": 3,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "148",
+          "role": "mid",
+          "blue_win_prob": 0.49696247360365675,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 13,
+          "phase": 3,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "193",
+          "role": "jungle",
+          "blue_win_prob": 0.49696247360365675,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 14,
+          "phase": 3,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "142",
+          "role": "mid",
+          "blue_win_prob": 0.49696247360365675,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 15,
+          "phase": 3,
+          "side": "red",
+          "action": "ban",
+          "hero_id": "517",
+          "role": "jungle",
+          "blue_win_prob": 0.49696247360365675,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 16,
+          "phase": 3,
+          "side": "blue",
+          "action": "ban",
+          "hero_id": "106",
+          "role": "mid",
+          "blue_win_prob": 0.49696247360365675,
+          "pure_bp_delta": 0.0,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 17,
+          "phase": 4,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "196",
+          "role": "adc",
+          "blue_win_prob": 0.5069438724644437,
+          "pure_bp_delta": 0.009981398860786972,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 18,
+          "phase": 4,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "163",
+          "role": "jungle",
+          "blue_win_prob": 0.5298899127854211,
+          "pure_bp_delta": 0.022946040320977357,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 19,
+          "phase": 4,
+          "side": "blue",
+          "action": "pick",
+          "hero_id": "548",
+          "role": "adc",
+          "blue_win_prob": 0.5760855914420587,
+          "pure_bp_delta": 0.04619567865663765,
+          "is_blunder": false
+        },
+        {
+          "step_idx": 20,
+          "phase": 4,
+          "side": "red",
+          "action": "pick",
+          "hero_id": "523",
+          "role": "mid",
+          "blue_win_prob": 0.5929745891044124,
+          "pure_bp_delta": 0.016888997662353633,
+          "is_blunder": false
+        }
+      ],
+      "blunder_summary": {
+        "step_idx": 10,
+        "actual_hero_id": "121",
+        "actual_win_prob": 0.5030375263963432,
+        "alternatives": [
+          {
+            "hero_id": "140",
+            "predicted_win_prob": 0.5891639090925589,
+            "gain_pp": 8.612638269621565,
+            "reason_tag": "同分路·当前阵容评分"
+          },
+          {
+            "hero_id": "514",
+            "predicted_win_prob": 0.5756419971338986,
+            "gain_pp": 7.260447073755538,
+            "reason_tag": "同分路·当前阵容评分"
+          },
+          {
+            "hero_id": "503",
+            "predicted_win_prob": 0.5673663739157354,
+            "gain_pp": 6.432884751939216,
+            "reason_tag": "同分路·当前阵容评分"
+          }
+        ]
+      }
+    }
+  ]
+}

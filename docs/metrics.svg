@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="670" height="32" viewBox="0 0 670 32" role="img" aria-label="9,662 games, 1,441 OOF, M1 Log-Loss 0.667374, M1 AUC 0.6307">
+<g font-family="system-ui, sans-serif" font-size="13" fill="white" text-anchor="middle">
+<rect width="139" height="32" rx="6" fill="#234776"/><text x="69" y="21">9,662 常规小局</text>
+<rect x="147" width="130" height="32" rx="6" fill="#234776"/><text x="212" y="21">1,441 验证局</text>
+<rect x="285" width="210" height="32" rx="6" fill="#076557"/><text x="390" y="21">M1 Log-Loss　0.667374</text>
+<rect x="503" width="167" height="32" rx="6" fill="#076557"/><text x="586" y="21">M1 AUC　0.6307</text></g></svg>

@@ -1,0 +1,20 @@
+matches.csv utf-8-sig rows=2887 fields=match_id,league_id,league,year,date,stage,bo,venue,team1,score1,team2,score2,winner,games sample= {'match_id': '2019030601', 'league_id': '20190001', 'league': '2019KPL春季赛', 'year': '2019', 'date': '2019-03-06', 'stage': '常规赛', 'bo': '5', 'venue': '成都', 'tea
+battles.jsonl utf-8 rows=11141 fields=battle_id,match_id,game_no,league_id,league,year,league_type,date,stage,bo,blue,red,winner_side,duration_sec,stats,first_pick_side,bans,picks,complete,draft sample= {'battle_id': '1038107152_10_1718539377', 'match_id': '2024061603', 'game_no': 1, 'league_id': '20240002', 'league': '2024年KPL夏季赛', 'year': 2024, 'league_type':
+heroes.json utf-8 rows=133 fields=hero_id,hero sample= {'hero_id': 105, 'hero': '廉颇'}
+players.jsonl utf-8 rows=11141 fields=battle_id,players sample= {'battle_id': '1038107152_10_1718539377', 'players': [['red', '不知火舞', '向鱼', '中路'], ['red', '大司命', '小胖', '打野'], ['blue', '曹操', '流星', '对抗路'], ['red', '廉颇', '一笙', 
+draft-actions.csv utf-8-sig rows=184441 fields=battle_id,ord,camp,side,action,hero,hero_id,pos sample= {'battle_id': '1038107152_10_1718539377', 'ord': '1', 'camp': '1', 'side': 'blue', 'action': 'ban', 'hero': '鲁班大师', 'hero_id': '525', 'pos': '0'}
+Counter({'regular': 9662, 'incomplete': 1240, 'blind': 84, 'unknown_team': 65, 'global_repeat': 41, 'invalid_series': 24, 'nonstandard': 24, 'suspect_forfeit': 1}) Counter({'swapped': 5534, 'original': 5506, 'unknown': 101})
+score audit Counter({'consistent': 2848, 'unknown': 37, 'mismatch': 2})
+M2b skipped: LightGBM unavailable
+fold 8078 2025-11-08 -> 143 2025-12-06 2026-01-02
+fold 8221 2026-01-02 -> 569 2026-01-14 2026-04-11
+fold 8790 2026-04-11 -> 164 2026-04-25 2026-05-23
+fold 8954 2026-05-23 -> 550 2026-06-17 2026-09-12
+fold 9504 2026-09-12 -> 158 2026-10-02 2026-10-22
+        window     n   logloss     brier       auc
+model                                             
+M0     overall  1441  0.670563  0.238954  0.622647
+M1     overall  1441  0.667374  0.237400  0.630653
+M2a    overall  1441  0.670233  0.238793  0.624233
+M3     overall  1441  0.674599  0.240942  0.612832
+cases 10 train 9504 holdout 158

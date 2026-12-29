@@ -1,0 +1,62 @@
+name: Deploy HoK BP Dashboard to GitHub Pages
+on:
+  push:
+    branches: [main]
+    paths: ['web/**', '.github/workflows/deploy.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - name: Verify six production datasets
+        run: |
+          mkdir -p dist/data
+          for file in heroes_meta model_weights meta_by_season pairwise_lookup team_elo_timeline blunder_cases; do
+            test -s data/$file.json
+            test -s dist/data/$file.json || cp data/$file.json dist/data/
+            cmp data/$file.json dist/data/$file.json
+            node -e 'JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"))' dist/data/$file.json
+          done
+          node -e 'if(require("./dist/data/model_weights.json").meta.is_demo !== false) process.exit(1)'
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web/dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+      - name: Check published JSON
+        env:
+          BASE: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          for file in heroes_meta model_weights meta_by_season pairwise_lookup team_elo_timeline blunder_cases; do
+            curl --fail --retry 5 --retry-all-errors -sSL "${BASE%/}/data/$file.json" -o "$file.json"
+            node -e 'JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"))' "$file.json"
+          done
+          node -e 'if(require("./model_weights.json").meta.is_demo !== false) process.exit(1)'

@@ -1,0 +1,1278 @@
+{
+  "heroes": [
+    {
+      "id": "105",
+      "name": "廉颇",
+      "short_name": "廉颇",
+      "primary_role": "top",
+      "secondary_roles": [
+        "support"
+      ],
+      "tags": [],
+      "role_color": "#D97706"
+    },
+    {
+      "id": "106",
+      "name": "小乔",
+      "short_name": "小乔",
+      "primary_role": "mid",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#805AD5"
+    },
+    {
+      "id": "107",
+      "name": "赵云",
+      "short_name": "赵云",
+      "primary_role": "jungle",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "108",
+      "name": "墨子",
+      "short_name": "墨子",
+      "primary_role": "support",
+      "secondary_roles": [
+        "mid"
+      ],
+      "tags": [],
+      "role_color": "#0284C7"
+    },
+    {
+      "id": "109",
+      "name": "妲己",
+      "short_name": "妲己",
+      "primary_role": "mid",
+      "secondary_roles": [
+        "support"
+      ],
+      "tags": [],
+      "role_color": "#805AD5"
+    },
+    {
+      "id": "110",
+      "name": "嬴政",
+      "short_name": "嬴政",
+      "primary_role": "mid",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#805AD5"
+    },
+    {
+      "id": "111",
+      "name": "孙尚香",
+      "short_name": "孙尚香",
+      "primary_role": "adc",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#DC4960"
+    },
+    {
+      "id": "112",
+      "name": "鲁班七号",
+      "short_name": "鲁班七号",
+      "primary_role": "adc",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#DC4960"
+    },
+    {
+      "id": "113",
+      "name": "庄周",
+      "short_name": "庄周",
+      "primary_role": "support",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#0284C7"
+    },
+    {
+      "id": "114",
+      "name": "刘禅",
+      "short_name": "刘禅",
+      "primary_role": "support",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#0284C7"
+    },
+    {
+      "id": "115",
+      "name": "高渐离",
+      "short_name": "高渐离",
+      "primary_role": "mid",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#805AD5"
+    },
+    {
+      "id": "116",
+      "name": "阿轲",
+      "short_name": "阿轲",
+      "primary_role": "jungle",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "117",
+      "name": "钟无艳",
+      "short_name": "钟无艳",
+      "primary_role": "top",
+      "secondary_roles": [
+        "jungle"
+      ],
+      "tags": [],
+      "role_color": "#D97706"
+    },
+    {
+      "id": "118",
+      "name": "孙膑",
+      "short_name": "孙膑",
+      "primary_role": "support",
+      "secondary_roles": [],
+      "tags": [
+        "加速"
+      ],
+      "role_color": "#0284C7"
+    },
+    {
+      "id": "119",
+      "name": "扁鹊",
+      "short_name": "扁鹊",
+      "primary_role": "mid",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#805AD5"
+    },
+    {
+      "id": "120",
+      "name": "白起",
+      "short_name": "白起",
+      "primary_role": "top",
+      "secondary_roles": [
+        "jungle"
+      ],
+      "tags": [
+        "开团",
+        "控制"
+      ],
+      "role_color": "#D97706"
+    },
+    {
+      "id": "121",
+      "name": "芈月",
+      "short_name": "芈月",
+      "primary_role": "top",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#D97706"
+    },
+    {
+      "id": "123",
+      "name": "吕布",
+      "short_name": "吕布",
+      "primary_role": "top",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#D97706"
+    },
+    {
+      "id": "124",
+      "name": "周瑜",
+      "short_name": "周瑜",
+      "primary_role": "mid",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#805AD5"
+    },
+    {
+      "id": "125",
+      "name": "元歌",
+      "short_name": "元歌",
+      "primary_role": "mid",
+      "secondary_roles": [
+        "top"
+      ],
+      "tags": [],
+      "role_color": "#805AD5"
+    },
+    {
+      "id": "126",
+      "name": "夏侯惇",
+      "short_name": "夏侯惇",
+      "primary_role": "jungle",
+      "secondary_roles": [
+        "top"
+      ],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "127",
+      "name": "甄姬",
+      "short_name": "甄姬",
+      "primary_role": "mid",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#805AD5"
+    },
+    {
+      "id": "128",
+      "name": "曹操",
+      "short_name": "曹操",
+      "primary_role": "top",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#D97706"
+    },
+    {
+      "id": "129",
+      "name": "典韦",
+      "short_name": "典韦",
+      "primary_role": "jungle",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "130",
+      "name": "宫本武藏",
+      "short_name": "宫本武藏",
+      "primary_role": "jungle",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "131",
+      "name": "李白",
+      "short_name": "李白",
+      "primary_role": "jungle",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "132",
+      "name": "马可波罗",
+      "short_name": "马可波罗",
+      "primary_role": "adc",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#DC4960"
+    },
+    {
+      "id": "133",
+      "name": "狄仁杰",
+      "short_name": "狄仁杰",
+      "primary_role": "adc",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#DC4960"
+    },
+    {
+      "id": "134",
+      "name": "达摩",
+      "short_name": "达摩",
+      "primary_role": "top",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#D97706"
+    },
+    {
+      "id": "135",
+      "name": "项羽",
+      "short_name": "项羽",
+      "primary_role": "top",
+      "secondary_roles": [
+        "support"
+      ],
+      "tags": [],
+      "role_color": "#D97706"
+    },
+    {
+      "id": "136",
+      "name": "武则天",
+      "short_name": "武则天",
+      "primary_role": "mid",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#805AD5"
+    },
+    {
+      "id": "137",
+      "name": "司马懿",
+      "short_name": "司马懿",
+      "primary_role": "mid",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#805AD5"
+    },
+    {
+      "id": "138",
+      "name": "王维",
+      "short_name": "王维",
+      "primary_role": "mid",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#805AD5"
+    },
+    {
+      "id": "139",
+      "name": "老夫子",
+      "short_name": "老夫子",
+      "primary_role": "top",
+      "secondary_roles": [
+        "adc"
+      ],
+      "tags": [],
+      "role_color": "#D97706"
+    },
+    {
+      "id": "140",
+      "name": "关羽",
+      "short_name": "关羽",
+      "primary_role": "top",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#D97706"
+    },
+    {
+      "id": "141",
+      "name": "貂蝉",
+      "short_name": "貂蝉",
+      "primary_role": "mid",
+      "secondary_roles": [
+        "top"
+      ],
+      "tags": [],
+      "role_color": "#805AD5"
+    },
+    {
+      "id": "142",
+      "name": "安琪拉",
+      "short_name": "安琪拉",
+      "primary_role": "mid",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#805AD5"
+    },
+    {
+      "id": "144",
+      "name": "程咬金",
+      "short_name": "程咬金",
+      "primary_role": "top",
+      "secondary_roles": [
+        "mid"
+      ],
+      "tags": [],
+      "role_color": "#D97706"
+    },
+    {
+      "id": "146",
+      "name": "露娜",
+      "short_name": "露娜",
+      "primary_role": "jungle",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "148",
+      "name": "姜子牙",
+      "short_name": "姜子牙",
+      "primary_role": "mid",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#805AD5"
+    },
+    {
+      "id": "149",
+      "name": "刘邦",
+      "short_name": "刘邦",
+      "primary_role": "support",
+      "secondary_roles": [
+        "top"
+      ],
+      "tags": [],
+      "role_color": "#0284C7"
+    },
+    {
+      "id": "150",
+      "name": "韩信",
+      "short_name": "韩信",
+      "primary_role": "jungle",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "151",
+      "name": "孙权",
+      "short_name": "孙权",
+      "primary_role": "adc",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#DC4960"
+    },
+    {
+      "id": "152",
+      "name": "王昭君",
+      "short_name": "王昭君",
+      "primary_role": "mid",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#805AD5"
+    },
+    {
+      "id": "153",
+      "name": "兰陵王",
+      "short_name": "兰陵王",
+      "primary_role": "jungle",
+      "secondary_roles": [
+        "support"
+      ],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "154",
+      "name": "花木兰",
+      "short_name": "花木兰",
+      "primary_role": "top",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#D97706"
+    },
+    {
+      "id": "155",
+      "name": "艾琳",
+      "short_name": "艾琳",
+      "primary_role": "adc",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#DC4960"
+    },
+    {
+      "id": "156",
+      "name": "张良",
+      "short_name": "张良",
+      "primary_role": "support",
+      "secondary_roles": [
+        "mid"
+      ],
+      "tags": [
+        "压制"
+      ],
+      "role_color": "#0284C7"
+    },
+    {
+      "id": "157",
+      "name": "不知火舞",
+      "short_name": "不知火舞",
+      "primary_role": "mid",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#805AD5"
+    },
+    {
+      "id": "159",
+      "name": "朵莉亚",
+      "short_name": "朵莉亚",
+      "primary_role": "support",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#0284C7"
+    },
+    {
+      "id": "162",
+      "name": "娜可露露",
+      "short_name": "娜可露露",
+      "primary_role": "jungle",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "163",
+      "name": "橘右京",
+      "short_name": "橘右京",
+      "primary_role": "jungle",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "166",
+      "name": "亚瑟",
+      "short_name": "亚瑟",
+      "primary_role": "top",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#D97706"
+    },
+    {
+      "id": "167",
+      "name": "孙悟空",
+      "short_name": "孙悟空",
+      "primary_role": "jungle",
+      "secondary_roles": [
+        "support"
+      ],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "168",
+      "name": "牛魔",
+      "short_name": "牛魔",
+      "primary_role": "support",
+      "secondary_roles": [],
+      "tags": [
+        "开团",
+        "控制"
+      ],
+      "role_color": "#0284C7"
+    },
+    {
+      "id": "169",
+      "name": "后羿",
+      "short_name": "后羿",
+      "primary_role": "adc",
+      "secondary_roles": [],
+      "tags": [
+        "持续输出"
+      ],
+      "role_color": "#DC4960"
+    },
+    {
+      "id": "170",
+      "name": "刘备",
+      "short_name": "刘备",
+      "primary_role": "jungle",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "171",
+      "name": "张飞",
+      "short_name": "张飞",
+      "primary_role": "support",
+      "secondary_roles": [],
+      "tags": [
+        "开团",
+        "保护"
+      ],
+      "role_color": "#0284C7"
+    },
+    {
+      "id": "172",
+      "name": "蚩奼",
+      "short_name": "蚩奼",
+      "primary_role": "adc",
+      "secondary_roles": [
+        "top"
+      ],
+      "tags": [],
+      "role_color": "#DC4960"
+    },
+    {
+      "id": "173",
+      "name": "李元芳",
+      "short_name": "李元芳",
+      "primary_role": "adc",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#DC4960"
+    },
+    {
+      "id": "174",
+      "name": "虞姬",
+      "short_name": "虞姬",
+      "primary_role": "adc",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#DC4960"
+    },
+    {
+      "id": "175",
+      "name": "钟馗",
+      "short_name": "钟馗",
+      "primary_role": "support",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#0284C7"
+    },
+    {
+      "id": "176",
+      "name": "杨玉环",
+      "short_name": "杨玉环",
+      "primary_role": "jungle",
+      "secondary_roles": [
+        "mid",
+        "support"
+      ],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "177",
+      "name": "苍",
+      "short_name": "苍",
+      "primary_role": "adc",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#DC4960"
+    },
+    {
+      "id": "178",
+      "name": "杨戬",
+      "short_name": "杨戬",
+      "primary_role": "jungle",
+      "secondary_roles": [
+        "top"
+      ],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "179",
+      "name": "女娲",
+      "short_name": "女娲",
+      "primary_role": "mid",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#805AD5"
+    },
+    {
+      "id": "180",
+      "name": "哪吒",
+      "short_name": "哪吒",
+      "primary_role": "jungle",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "182",
+      "name": "干将莫邪",
+      "short_name": "干将莫邪",
+      "primary_role": "mid",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#805AD5"
+    },
+    {
+      "id": "183",
+      "name": "雅典娜",
+      "short_name": "雅典娜",
+      "primary_role": "support",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#0284C7"
+    },
+    {
+      "id": "184",
+      "name": "蔡文姬",
+      "short_name": "蔡文姬",
+      "primary_role": "support",
+      "secondary_roles": [],
+      "tags": [
+        "回复"
+      ],
+      "role_color": "#0284C7"
+    },
+    {
+      "id": "186",
+      "name": "太乙真人",
+      "short_name": "太乙真人",
+      "primary_role": "support",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#0284C7"
+    },
+    {
+      "id": "187",
+      "name": "东皇太一",
+      "short_name": "东皇太一",
+      "primary_role": "support",
+      "secondary_roles": [],
+      "tags": [
+        "压制"
+      ],
+      "role_color": "#0284C7"
+    },
+    {
+      "id": "188",
+      "name": "大禹",
+      "short_name": "大禹",
+      "primary_role": "support",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#0284C7"
+    },
+    {
+      "id": "189",
+      "name": "鬼谷子",
+      "short_name": "鬼谷子",
+      "primary_role": "support",
+      "secondary_roles": [],
+      "tags": [
+        "开团",
+        "控制"
+      ],
+      "role_color": "#0284C7"
+    },
+    {
+      "id": "190",
+      "name": "诸葛亮",
+      "short_name": "诸葛亮",
+      "primary_role": "mid",
+      "secondary_roles": [
+        "jungle"
+      ],
+      "tags": [],
+      "role_color": "#805AD5"
+    },
+    {
+      "id": "191",
+      "name": "大乔",
+      "short_name": "大乔",
+      "primary_role": "support",
+      "secondary_roles": [
+        "mid"
+      ],
+      "tags": [
+        "转线"
+      ],
+      "role_color": "#0284C7"
+    },
+    {
+      "id": "192",
+      "name": "黄忠",
+      "short_name": "黄忠",
+      "primary_role": "adc",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#DC4960"
+    },
+    {
+      "id": "193",
+      "name": "铠",
+      "short_name": "铠",
+      "primary_role": "jungle",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "194",
+      "name": "苏烈",
+      "short_name": "苏烈",
+      "primary_role": "support",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#0284C7"
+    },
+    {
+      "id": "195",
+      "name": "百里玄策",
+      "short_name": "百里玄策",
+      "primary_role": "jungle",
+      "secondary_roles": [
+        "adc"
+      ],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "196",
+      "name": "百里守约",
+      "short_name": "百里守约",
+      "primary_role": "adc",
+      "secondary_roles": [
+        "mid"
+      ],
+      "tags": [],
+      "role_color": "#DC4960"
+    },
+    {
+      "id": "197",
+      "name": "弈星",
+      "short_name": "弈星",
+      "primary_role": "mid",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#805AD5"
+    },
+    {
+      "id": "198",
+      "name": "梦奇",
+      "short_name": "梦奇",
+      "primary_role": "jungle",
+      "secondary_roles": [
+        "top"
+      ],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "199",
+      "name": "公孙离",
+      "short_name": "公孙离",
+      "primary_role": "adc",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#DC4960"
+    },
+    {
+      "id": "312",
+      "name": "沈梦溪",
+      "short_name": "沈梦溪",
+      "primary_role": "mid",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#805AD5"
+    },
+    {
+      "id": "501",
+      "name": "明世隐",
+      "short_name": "明世隐",
+      "primary_role": "support",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#0284C7"
+    },
+    {
+      "id": "502",
+      "name": "裴擒虎",
+      "short_name": "裴擒虎",
+      "primary_role": "jungle",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "503",
+      "name": "狂铁",
+      "short_name": "狂铁",
+      "primary_role": "top",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#D97706"
+    },
+    {
+      "id": "504",
+      "name": "米莱狄",
+      "short_name": "米莱狄",
+      "primary_role": "mid",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#805AD5"
+    },
+    {
+      "id": "505",
+      "name": "瑶",
+      "short_name": "瑶",
+      "primary_role": "support",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#0284C7"
+    },
+    {
+      "id": "506",
+      "name": "云中君",
+      "short_name": "云中君",
+      "primary_role": "jungle",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "507",
+      "name": "李信",
+      "short_name": "李信",
+      "primary_role": "top",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#D97706"
+    },
+    {
+      "id": "508",
+      "name": "伽罗",
+      "short_name": "伽罗",
+      "primary_role": "adc",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#DC4960"
+    },
+    {
+      "id": "509",
+      "name": "盾山",
+      "short_name": "盾山",
+      "primary_role": "support",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#0284C7"
+    },
+    {
+      "id": "510",
+      "name": "孙策",
+      "short_name": "孙策",
+      "primary_role": "top",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#D97706"
+    },
+    {
+      "id": "511",
+      "name": "猪八戒",
+      "short_name": "猪八戒",
+      "primary_role": "top",
+      "secondary_roles": [
+        "jungle"
+      ],
+      "tags": [],
+      "role_color": "#D97706"
+    },
+    {
+      "id": "513",
+      "name": "上官婉儿",
+      "short_name": "上官婉儿",
+      "primary_role": "mid",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#805AD5"
+    },
+    {
+      "id": "514",
+      "name": "亚连",
+      "short_name": "亚连",
+      "primary_role": "top",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#D97706"
+    },
+    {
+      "id": "515",
+      "name": "嫦娥",
+      "short_name": "嫦娥",
+      "primary_role": "mid",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#805AD5"
+    },
+    {
+      "id": "517",
+      "name": "大司命",
+      "short_name": "大司命",
+      "primary_role": "jungle",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "518",
+      "name": "马超",
+      "short_name": "马超",
+      "primary_role": "top",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#D97706"
+    },
+    {
+      "id": "519",
+      "name": "敖隐",
+      "short_name": "敖隐",
+      "primary_role": "adc",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#DC4960"
+    },
+    {
+      "id": "521",
+      "name": "海月",
+      "short_name": "海月",
+      "primary_role": "mid",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#805AD5"
+    },
+    {
+      "id": "522",
+      "name": "曜",
+      "short_name": "曜",
+      "primary_role": "jungle",
+      "secondary_roles": [
+        "top"
+      ],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "523",
+      "name": "西施",
+      "short_name": "西施",
+      "primary_role": "mid",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#805AD5"
+    },
+    {
+      "id": "524",
+      "name": "蒙犽",
+      "short_name": "蒙犽",
+      "primary_role": "adc",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#DC4960"
+    },
+    {
+      "id": "525",
+      "name": "鲁班大师",
+      "short_name": "鲁班大师",
+      "primary_role": "support",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#0284C7"
+    },
+    {
+      "id": "527",
+      "name": "蒙恬",
+      "short_name": "蒙恬",
+      "primary_role": "top",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#D97706"
+    },
+    {
+      "id": "528",
+      "name": "澜",
+      "short_name": "澜",
+      "primary_role": "jungle",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "529",
+      "name": "盘古",
+      "short_name": "盘古",
+      "primary_role": "jungle",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "531",
+      "name": "镜",
+      "short_name": "镜",
+      "primary_role": "jungle",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "533",
+      "name": "阿古朵",
+      "short_name": "阿古朵",
+      "primary_role": "jungle",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "534",
+      "name": "桑启",
+      "short_name": "桑启",
+      "primary_role": "support",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#0284C7"
+    },
+    {
+      "id": "536",
+      "name": "夏洛特",
+      "short_name": "夏洛特",
+      "primary_role": "top",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#D97706"
+    },
+    {
+      "id": "537",
+      "name": "司空震",
+      "short_name": "司空震",
+      "primary_role": "top",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#D97706"
+    },
+    {
+      "id": "538",
+      "name": "云缨",
+      "short_name": "云缨",
+      "primary_role": "jungle",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "540",
+      "name": "金蝉",
+      "short_name": "金蝉",
+      "primary_role": "mid",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#805AD5"
+    },
+    {
+      "id": "542",
+      "name": "暃",
+      "short_name": "暃",
+      "primary_role": "jungle",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "544",
+      "name": "赵怀真",
+      "short_name": "赵怀真",
+      "primary_role": "jungle",
+      "secondary_roles": [
+        "support"
+      ],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "545",
+      "name": "莱西奥",
+      "short_name": "莱西奥",
+      "primary_role": "adc",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#DC4960"
+    },
+    {
+      "id": "547",
+      "name": "卢雅那",
+      "short_name": "卢雅那",
+      "primary_role": "adc",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#DC4960"
+    },
+    {
+      "id": "548",
+      "name": "戈娅",
+      "short_name": "戈娅",
+      "primary_role": "adc",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#DC4960"
+    },
+    {
+      "id": "549",
+      "name": "心魔六耳",
+      "short_name": "心魔六耳",
+      "primary_role": "jungle",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "550",
+      "name": "空空儿",
+      "short_name": "空空儿",
+      "primary_role": "support",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#0284C7"
+    },
+    {
+      "id": "558",
+      "name": "影",
+      "short_name": "影",
+      "primary_role": "top",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#D97706"
+    },
+    {
+      "id": "563",
+      "name": "海诺",
+      "short_name": "海诺",
+      "primary_role": "mid",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#805AD5"
+    },
+    {
+      "id": "564",
+      "name": "姬小满",
+      "short_name": "姬小满",
+      "primary_role": "top",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#D97706"
+    },
+    {
+      "id": "577",
+      "name": "少司缘",
+      "short_name": "少司缘",
+      "primary_role": "support",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#0284C7"
+    },
+    {
+      "id": "581",
+      "name": "元流之子(坦克)",
+      "short_name": "元流之子(坦克)",
+      "primary_role": "jungle",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "582",
+      "name": "元流之子(法师)",
+      "short_name": "元流之子(法师)",
+      "primary_role": "mid",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#805AD5"
+    },
+    {
+      "id": "583",
+      "name": "元流之子(刺客)",
+      "short_name": "元流之子(刺客)",
+      "primary_role": "jungle",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#059669"
+    },
+    {
+      "id": "584",
+      "name": "元流之子(射手)",
+      "short_name": "元流之子(射手)",
+      "primary_role": "adc",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#DC4960"
+    },
+    {
+      "id": "585",
+      "name": "元流之子(辅助)",
+      "short_name": "元流之子(辅助)",
+      "primary_role": "support",
+      "secondary_roles": [],
+      "tags": [],
+      "role_color": "#0284C7"
+    }
+  ]
+}

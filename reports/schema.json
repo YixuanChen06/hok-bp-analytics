@@ -1,0 +1,428 @@
+[
+  {
+    "file": "matches.csv",
+    "encoding": "utf-8-sig",
+    "rows": 2887,
+    "fields": [
+      "match_id",
+      "league_id",
+      "league",
+      "year",
+      "date",
+      "stage",
+      "bo",
+      "venue",
+      "team1",
+      "score1",
+      "team2",
+      "score2",
+      "winner",
+      "games"
+    ],
+    "missing": {
+      "match_id": 0,
+      "league_id": 0,
+      "league": 0,
+      "year": 0,
+      "date": 0,
+      "stage": 49,
+      "bo": 0,
+      "venue": 142,
+      "team1": 0,
+      "score1": 0,
+      "team2": 0,
+      "score2": 0,
+      "winner": 3,
+      "games": 0
+    },
+    "sample": {
+      "match_id": "2019030601",
+      "league_id": "20190001",
+      "league": "2019KPL春季赛",
+      "year": "2019",
+      "date": "2019-03-06",
+      "stage": "常规赛",
+      "bo": "5",
+      "venue": "成都",
+      "team1": "南通Hero久竞",
+      "score1": "3",
+      "team2": "重庆狼队",
+      "score2": "0",
+      "winner": "南通Hero久竞",
+      "games": "3"
+    }
+  },
+  {
+    "file": "battles.jsonl",
+    "encoding": "utf-8",
+    "rows": 11141,
+    "fields": [
+      "battle_id",
+      "match_id",
+      "game_no",
+      "league_id",
+      "league",
+      "year",
+      "league_type",
+      "date",
+      "stage",
+      "bo",
+      "blue",
+      "red",
+      "winner_side",
+      "duration_sec",
+      "stats",
+      "first_pick_side",
+      "bans",
+      "picks",
+      "complete",
+      "draft"
+    ],
+    "missing": {
+      "battle_id": 0,
+      "match_id": 0,
+      "game_no": 0,
+      "league_id": 0,
+      "league": 0,
+      "year": 0,
+      "league_type": 0,
+      "date": 0,
+      "stage": 71,
+      "bo": 0,
+      "blue": 0,
+      "red": 0,
+      "winner_side": 0,
+      "duration_sec": 0,
+      "stats": 0,
+      "first_pick_side": 1260,
+      "bans": 0,
+      "picks": 0,
+      "complete": 0,
+      "draft": 0
+    },
+    "sample": {
+      "battle_id": "1038107152_10_1718539377",
+      "match_id": "2024061603",
+      "game_no": 1,
+      "league_id": "20240002",
+      "league": "2024年KPL夏季赛",
+      "year": 2024,
+      "league_type": "kpl",
+      "date": "2024-06-16",
+      "stage": "常规赛",
+      "bo": 5,
+      "blue": {
+        "team": "重庆狼队",
+        "team_id": "10001",
+        "abbr": "狼队",
+        "score": 3,
+        "win": false
+      },
+      "red": {
+        "team": "深圳DYG",
+        "team_id": "10008",
+        "abbr": "DYG",
+        "score": 0,
+        "win": true
+      },
+      "winner_side": "red",
+      "duration_sec": 942,
+      "stats": {
+        "blue": {
+          "kills": 5,
+          "deaths": 10,
+          "assists": 15,
+          "gold": 42624,
+          "towers": 1
+        },
+        "red": {
+          "kills": 10,
+          "deaths": 5,
+          "assists": 30,
+          "gold": 50177,
+          "towers": 2
+        }
+      },
+      "first_pick_side": "blue",
+      "bans": 8,
+      "picks": 10,
+      "complete": true,
+      "draft": [
+        {
+          "n": 1,
+          "camp": 1,
+          "action": "ban",
+          "hero": "鲁班大师",
+          "hid": 525,
+          "pos": 0
+        },
+        {
+          "n": 2,
+          "camp": 2,
+          "action": "ban",
+          "hero": "大乔",
+          "hid": 191,
+          "pos": 0
+        },
+        {
+          "n": 3,
+          "camp": 1,
+          "action": "ban",
+          "hero": "沈梦溪",
+          "hid": 312,
+          "pos": 0
+        },
+        {
+          "n": 4,
+          "camp": 2,
+          "action": "ban",
+          "hero": "孙策",
+          "hid": 510,
+          "pos": 0
+        },
+        {
+          "n": 5,
+          "camp": 1,
+          "action": "pick",
+          "hero": "甄姬",
+          "hid": 127,
+          "pos": 0
+        },
+        {
+          "n": 6,
+          "camp": 2,
+          "action": "pick",
+          "hero": "大司命",
+          "hid": 517,
+          "pos": 1
+        },
+        {
+          "n": 7,
+          "camp": 2,
+          "action": "pick",
+          "hero": "不知火舞",
+          "hid": 157,
+          "pos": 0
+        },
+        {
+          "n": 8,
+          "camp": 1,
+          "action": "pick",
+          "hero": "宫本武藏",
+          "hid": 130,
+          "pos": 1
+        },
+        {
+          "n": 9,
+          "camp": 1,
+          "action": "pick",
+          "hero": "狄仁杰",
+          "hid": 133,
+          "pos": 2
+        },
+        {
+          "n": 10,
+          "camp": 2,
+          "action": "pick",
+          "hero": "公孙离",
+          "hid": 199,
+          "pos": 2
+        },
+        {
+          "n": 11,
+          "camp": 2,
+          "action": "ban",
+          "hero": "朵莉亚",
+          "hid": 159,
+          "pos": 0
+        },
+        {
+          "n": 12,
+          "camp": 1,
+          "action": "ban",
+          "hero": "亚连",
+          "hid": 514,
+          "pos": 0
+        },
+        {
+          "n": 13,
+          "camp": 2,
+          "action": "ban",
+          "hero": "孙膑",
+          "hid": 118,
+          "pos": 0
+        },
+        {
+          "n": 14,
+          "camp": 1,
+          "action": "ban",
+          "hero": "狂铁",
+          "hid": 503,
+          "pos": 0
+        },
+        {
+          "n": 15,
+          "camp": 2,
+          "action": "pick",
+          "hero": "姬小满",
+          "hid": 564,
+          "pos": 3
+        },
+        {
+          "n": 16,
+          "camp": 1,
+          "action": "pick",
+          "hero": "蔡文姬",
+          "hid": 184,
+          "pos": 4
+        },
+        {
+          "n": 17,
+          "camp": 1,
+          "action": "pick",
+          "hero": "曹操",
+          "hid": 128,
+          "pos": 3
+        },
+        {
+          "n": 18,
+          "camp": 2,
+          "action": "pick",
+          "hero": "廉颇",
+          "hid": 105,
+          "pos": 4
+        }
+      ]
+    }
+  },
+  {
+    "file": "heroes.json",
+    "encoding": "utf-8",
+    "rows": 133,
+    "fields": [
+      "hero_id",
+      "hero"
+    ],
+    "missing": {
+      "hero_id": 0,
+      "hero": 0
+    },
+    "sample": {
+      "hero_id": 105,
+      "hero": "廉颇"
+    }
+  },
+  {
+    "file": "players.jsonl",
+    "encoding": "utf-8",
+    "rows": 11141,
+    "fields": [
+      "battle_id",
+      "players"
+    ],
+    "missing": {
+      "battle_id": 0,
+      "players": 0
+    },
+    "sample": {
+      "battle_id": "1038107152_10_1718539377",
+      "players": [
+        [
+          "red",
+          "不知火舞",
+          "向鱼",
+          "中路"
+        ],
+        [
+          "red",
+          "大司命",
+          "小胖",
+          "打野"
+        ],
+        [
+          "blue",
+          "曹操",
+          "流星",
+          "对抗路"
+        ],
+        [
+          "red",
+          "廉颇",
+          "一笙",
+          "游走"
+        ],
+        [
+          "blue",
+          "甄姬",
+          "青枫",
+          "中路"
+        ],
+        [
+          "blue",
+          "宫本武藏",
+          "夏凌",
+          "打野"
+        ],
+        [
+          "blue",
+          "蔡文姬",
+          "阿改",
+          "游走"
+        ],
+        [
+          "blue",
+          "狄仁杰",
+          "钎城",
+          "发育路"
+        ],
+        [
+          "red",
+          "公孙离",
+          "道崽",
+          "发育路"
+        ],
+        [
+          "red",
+          "姬小满",
+          "归期",
+          "对抗路"
+        ]
+      ]
+    }
+  },
+  {
+    "file": "draft-actions.csv",
+    "encoding": "utf-8-sig",
+    "rows": 184441,
+    "fields": [
+      "battle_id",
+      "ord",
+      "camp",
+      "side",
+      "action",
+      "hero",
+      "hero_id",
+      "pos"
+    ],
+    "missing": {
+      "battle_id": 0,
+      "ord": 0,
+      "camp": 0,
+      "side": 0,
+      "action": 0,
+      "hero": 0,
+      "hero_id": 0,
+      "pos": 0
+    },
+    "sample": {
+      "battle_id": "1038107152_10_1718539377",
+      "ord": "1",
+      "camp": "1",
+      "side": "blue",
+      "action": "ban",
+      "hero": "鲁班大师",
+      "hero_id": "525",
+      "pos": "0"
+    }
+  }
+]
