@@ -133,6 +133,11 @@ function App() {
                   >
                     <Icon size={17} />
                     {t}
+                    {i === 5 && (
+                      <span className="ml-1 text-[10px] font-semibold tracking-wide text-amber-500">
+                        BETA
+                      </span>
+                    )}
                   </button>
                 );
               })}

@@ -32,9 +32,6 @@ def main():
         duration_curves=dur,
         ban_examples=bans,
     )
-    (WEB / "ban_and_residual.json").write_text(
-        json.dumps(data, ensure_ascii=False, allow_nan=False)
-    )
     (REPORT / "dynamic_roles.json").write_text(
         json.dumps(dict(training=roles, year2026=year), ensure_ascii=False, indent=2)
     )
@@ -107,7 +104,7 @@ def main():
     ]
     for a in roles:
         lines.append(
-            f"\n- 截至 {a['end']} 动态 {a['dynamic_n']}，静态 {a['static_n']}。新增 {'、'.join(a['added'])}。移出 {'、'.join(a['removed'])}。"
+            f"\n- 截至 {a['end']} 动态 {a['dynamic_n']}，静态 {a['static_n']}。新增 {'、'.join(a['added']) or '无'}。移出 {'、'.join(a['removed'])}。"
         )
     lines += [
         "",
@@ -121,6 +118,12 @@ def main():
             f"\n- {a['date']} {a['ban_team']} 对 {a['opponent']} G{a['game']} 第 {a['step']} 手禁 {h[a['actual']]['name']}，M1 建议 "
             + "、".join(h[x["id"]]["name"] for x in a["M1"])
         )
+    from src.analytics.review import review
+
+    lines.extend(review(games, h, oof, data))
+    (WEB / "ban_and_residual.json").write_text(
+        json.dumps(data, ensure_ascii=False, allow_nan=False)
+    )
     (REPORT / "sprint1_v2.md").write_text("\n".join(lines) + "\n")
 
 

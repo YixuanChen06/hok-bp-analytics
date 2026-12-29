@@ -51,6 +51,12 @@ type Ban = {
 };
 type Curve = { n: number; wr: number | null; ci: CI | null };
 type S1 = {
+  review?: {
+    simultaneous_ci: CI;
+    nested: Score;
+    gate_vs_m1: Score;
+    ban_hit: Record<string, { n: number; hits: number; rate: number; ci: CI }>;
+  };
   calibration_gate_summary: { overall: Record<string, Score> };
   side_prior_summary: {
     windows: { scores: Record<string, Score>; actual: number }[];
@@ -166,6 +172,13 @@ function Diagnostics({ a }: { a: S1 }) {
     [idx, I] = useState(0),
     [model, M] = useState<"M1" | "M2a">("M1"),
     [group, G] = useState("前期");
+  const review = a.review,
+    hit =
+      review?.ban_hit[
+        model +
+          "/" +
+          a.ban_examples.filter((x) => x.opponent === opp)[idx].phase
+      ];
   const teams = a.team_residuals.filter((t) => t.season === season);
   const bans = a.ban_examples.filter((x) => x.opponent === opp),
     b = bans[idx];
@@ -181,6 +194,12 @@ function Diagnostics({ a }: { a: S1 }) {
         <p>
           相对 M2a ΔLL {signed(gate.delta_ll, 6)}，95% [{ci(gate.delta_ll_ci)}
           ]。跳过首窗，暂不替换线上模型。
+          {review && (
+            <>
+              相对 M1 的 ΔLL {signed(review.gate_vs_m1.delta_ll, 6)}，95% [
+              {ci(review.gate_vs_m1.delta_ll_ci)}]。
+            </>
+          )}
         </p>
       </section>
       <section className="card">
@@ -190,9 +209,16 @@ function Diagnostics({ a }: { a: S1 }) {
         </strong>{" "}
         实测 {pct(win.actual, 2)} · n={win.scores[30].n}
         <p>
-          截距半衰期 365 → 30 天。四窗 ΔLL{" "}
-          {signed(side.overall[30].delta_ll, 6)}，95% [
-          {ci(side.overall[30].delta_ll_ci)}]。
+          M1 截距按赛事冻结，365 → 30 天。四窗 ΔLL{" "}
+          {signed(side.overall[30].delta_ll, 6)}，
+          {review ? "多重比较后 95%" : "单档 95%"} [
+          {ci(review?.simultaneous_ci ?? side.overall[30].delta_ll_ci)}]。
+          {review && (
+            <>
+              嵌套选档 Log-Loss {review.nested.logloss.toFixed(6)}，n=
+              {review.nested.n}。
+            </>
+          )}
         </p>
       </section>
       <section className="card lg:row-span-2">
@@ -348,6 +374,12 @@ function Diagnostics({ a }: { a: S1 }) {
           </div>
         ))}
         <p>
+          {hit && (
+            <>
+              同轮实际 Ban 进入 {model} Top-3 的比例为 {hit.hits}/{hit.n}（
+              {pct(hit.rate, 2)}），95% [{ci(hit.ci, 100)}]%。
+            </>
+          )}
           训练窗末 90 天 · 偏好向联赛均值收缩。分值仅供排序，未模拟后续抢选。
         </p>
       </section>
@@ -473,11 +505,10 @@ function Ingame({ wp, replay }: { wp: WP; replay: Replay }) {
         <strong>{m.games} 局</strong> {m.series} 个系列赛 · {m.nodes} 个有效节点
         {m.is_demo ? (
           <>
-            <progress
-              className="block w-full my-4"
-              max={20}
-              value={Math.min(20, m.games)}
-            />
+            <h3 className="mt-4 font-semibold">Beta · 采集框架预览</h3>
+            <p>
+              复盘问题：经济落后时，接团争龙、放龙换塔和放龙止损，哪种选择后局势变化更大？
+            </p>
             <p>
               流程验证模式 · 至少 20 局、5
               个系列赛且覆盖双方胜局才展示模型。建议先标 10 局，再扩至 60–80
@@ -485,9 +516,9 @@ function Ingame({ wp, replay }: { wp: WP; replay: Replay }) {
             </p>
             <div className="grid sm:grid-cols-3 gap-4 mt-4">
               {[
-                "01　对齐小局 ID 与赛前 M1",
-                "02　复核 0 / 4 / 10 / 15 / 20 分钟",
-                "03　配对资源团前后及 120 秒经济",
+                "01　赛前 · 以独立预测的 M1 胜率为起点",
+                "02　局中 · 复核 0 / 4 / 10 / 15 / 20 分钟的经济与资源",
+                "03　复盘 · 按经济和存活差分层，比较行动方胜率变化与两分钟经济差变化",
               ].map((t) => (
                 <b className="p-4 rounded-lg bg-slate-500/10" key={t}>
                   {t}
@@ -632,7 +663,7 @@ function Ingame({ wp, replay }: { wp: WP; replay: Replay }) {
       <section className="card lg:col-span-2">
         <h2>HUD 回放 · 演示原型</h2>
         <p className="weak">
-          已复核 {replay.cases.length} 场 · 目标 3–5 场 · 仅供案例展示，OCR
+          已复核 {replay.cases.length} 场 · 目标 1–2 场 · 仅供案例展示，OCR
           数据不参与训练。
         </p>
         {c && f && (

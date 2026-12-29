@@ -10,11 +10,8 @@ def diagnose(folds, h, oof):
     windows = []
     preds = {d: [] for d in [365, 30, 60, 90, 180]}
     for tr, v in folds:
-        m = Model(h, 1).fit(tr)
+        m, results = predict_window(tr, v, h, preds)
         b, e = m.theta[:2]
-        base = m.logits(tr) - b
-        dates = np.array([g["date"] for g in tr], dtype="datetime64[D]")
-        y = np.array([g["y"] for g in tr])
         f = oof.loc[[g["battle_id"] for g in v]]
         test = m.logits(v) - b
         np.testing.assert_allclose(expit(test + b), f.M1, atol=1e-9)
@@ -24,9 +21,7 @@ def diagnose(folds, h, oof):
             )
         scores = {}
         for d, arr in preds.items():
-            w = np.exp2(-(dates.max() - dates).astype(float) / d)
-            a = b if d == 365 else brentq(lambda t: w @ (expit(base + t) - y), -50, 50)
-            p = expit(test + a)
+            a, p = results[d]
             arr.extend(p)
             scores[d] = dict(
                 beta=a,
@@ -42,3 +37,19 @@ def diagnose(folds, h, oof):
             for d, p in preds.items()
         },
     )
+
+
+def predict_window(tr, v, h, grid):
+    m = Model(h, 1).fit(tr)
+    b, e = m.theta[:2]
+    base = m.logits(tr) - b
+    dates = np.array([g["date"] for g in tr], dtype="datetime64[D]")
+    y = np.array([g["y"] for g in tr])
+    test = m.logits(v) - b
+    results = {}
+    for d in grid:
+        w = np.exp2(-(dates.max() - dates).astype(float) / d)
+        a = b if d == 365 else brentq(lambda t: w @ (expit(base + t) - y), -50, 50)
+        p = expit(test + a)
+        results[d] = (a, p)
+    return m, results
